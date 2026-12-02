@@ -16,10 +16,26 @@ This file is public: it holds no private notes.
   the phone and desktop screenshots and said "push." The site is live.
 - **Contact:** the footer has a place for a contact address; the owner has not chosen it yet. The page was
   published without it.
+- **Taste Skill on the first build (checked 2026-12-02, after publishing):** the page was written with the
+  skill's guidance (its `SKILL.md` and its copy, layout, system and motion references), not through the
+  skill's own build steps, and it was not built to pass the skill's checkers. Run by hand at 1440 and
+  390 px:
+  - Copy check (`copy-lint.mjs`): 0 FAIL, 0 WARN.
+  - Performance (`perf.mjs`): 6 FAIL, three kinds at two widths. The fonts are 335 KB (see Next, smaller
+    font files); the hero's isle pictures load at once on purpose, so the growth has them ready; the hero
+    portraits are larger than they are shown. No long tasks, no layout shift.
+  - Consistency (`consistency.mjs`): 108 FAIL, 29 WARN. Roughly 30 follow from the owner's decisions (the
+    isle that grows with the scroll, no store button yet, no app screenshots). Roughly 75 are the skill's
+    layout rules, which the page was not built to: one section per screen, even section heights and gaps,
+    one set of column edges. A few are small and real: the drifting cloud has no pause, the hero names sit
+    4 px under their portraits, and the secondary text on white reads 6.57:1 (above the 4.5:1 minimum,
+    under the skill's 7:1).
+  - The skill's layout checker (`assets/layout/check.mjs`) has not been run.
 
 ## Next
 
-1. Owner's comments on the published page, if any.
+1. Owner's comments on the published page, if any. Open question for the owner (2026-12-02): bring the
+   layout in line with Taste Skill's rules now (see Status), or leave it for the Impeccable pass.
 2. Owner chooses the contact email for the footer (it goes into both `index.html` and `404.html`).
 3. Switch on Enforce HTTPS once the certificate exists.
 4. **Polish pass with Impeccable** (<https://github.com/pbakaus/impeccable>) after the owner's first review
