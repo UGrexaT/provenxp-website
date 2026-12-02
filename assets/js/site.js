@@ -1,7 +1,8 @@
 /* ProvenXP: the isle grows as you scroll through the hero.
    Loaded in <head> without defer so html.grow is set before the first paint (no layout shift).
-   Without this script, with reduced motion or on a short screen, the hero is one screen
-   showing the Legend isle and the seven ranks as a static row (see styles.css). */
+   Without this script, with reduced motion or on a short screen (one that leaves the pinned isle
+   less than 180 px), the hero is one screen showing the Legend isle and the seven ranks as a
+   static row (see styles.css). */
 (function () {
   'use strict';
   var root = document.documentElement;
@@ -24,9 +25,19 @@
     var items = hero.querySelectorAll('.ranks li');
     var rankEl = hero.querySelector('.stage__rank');
     var placeEl = hero.querySelector('.stage__place');
+    var frame = hero.querySelector('.stage__frame');
     var n = imgs.length;
     var shown = -1;
     var queued = false;
+    var MIN_ISLE = 180; // px: below this the pinned isle is too small to watch, so the hero stays static
+
+    // Turn the growth on only where it is wanted and the pinned screen leaves room for the isle
+    // (a short phone with the hero's words above it shows the static hero instead).
+    function setMode() {
+      var on = wanted();
+      root.classList.toggle('grow', on);
+      if (on && frame && frame.getBoundingClientRect().height < MIN_ISLE) root.classList.remove('grow');
+    }
 
     function text(li, sel) { var e = li.querySelector(sel); return e ? e.textContent : ''; }
 
@@ -76,16 +87,27 @@
     }
 
     function modeChange() {
-      root.classList.toggle('grow', wanted());
+      setMode();
+      queue();
+    }
+
+    var lastW = window.innerWidth, lastH = window.innerHeight;
+    function resized() {
+      // A phone's address bar changes the height a little while scrolling: only re-check on a real resize.
+      if (Math.abs(window.innerWidth - lastW) > 1 || Math.abs(window.innerHeight - lastH) > 120) {
+        lastW = window.innerWidth; lastH = window.innerHeight;
+        setMode();
+      }
       queue();
     }
 
     window.addEventListener('scroll', queue, { passive: true });
-    window.addEventListener('resize', queue, { passive: true });
+    window.addEventListener('resize', resized, { passive: true });
     [reduce, tall].forEach(function (mq) {
       if (mq.addEventListener) mq.addEventListener('change', modeChange);
       else if (mq.addListener) mq.addListener(modeChange);
     });
+    setMode();
     paint();
   }
 
