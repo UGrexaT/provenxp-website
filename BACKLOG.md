@@ -139,6 +139,23 @@ Owner:
   the isle that grows with the scroll, the app's pictures unchanged) and takes the copy's structure (one
   idea per screen, a picture for every feature, the modes as a table, larger headings). It is a third
   branch; the first two stay as they are. Nothing new is published until the owner chooses.
+- On the combined version: "I like it, but couple of things to change or fix". The six changes, made on
+  the branch `versions/combined`:
+  1. "'Free to play, with optional ads.' get rid of ', with optional ads.'" The site now says "Free to
+     play." This sets aside, for the website, the app's claims rule that "free" always names the ads
+     (`docs/store-listing.md`, "Claims check"); the ads are still described under "Your data, plainly".
+     AGENTS.md is changed to match.
+  2. "male sky pirates toes are wrongly shown". The fault is in the app's own picture
+     (`assets/world3d/portraits/starter-sky-pirate-man.webp`, the right boot), which the site shows
+     unchanged. The site now shows all fourteen heroes from the boots up, by cropping in CSS; the files
+     stay as they are. The picture itself has to be corrected in the app.
+  3. "in who is it for, it should say for everyone and then list as an example whatever is already
+     written".
+  4. "I think that your data section should be last". It is now the last section before the footer.
+  5. "in faq, is provenxp free should say yes free to play".
+  6. "get rid of this text 'The game's art was made with the help of AI tools.' why are you even showing
+     that?" The line was an agent's choice, not a requirement, and is removed from both pages. The rule
+     stays that the art is never called hand-drawn or human-made.
 
 Agent (to confirm at the first review):
 
@@ -146,7 +163,8 @@ Agent (to confirm at the first review):
   seven ranks, then the page moves on.
 - Fonts are the exact files the app bundles, unchanged (Quicksand 700, Nunito 600 and 700), with their
   licence files beside them.
-- The footer says "The game's art was made with the help of AI tools." and the site carries no copyright
+- (Removed by the owner on 2026-12-02, see above: the line about AI tools.) The footer says "The game's
+  art was made with the help of AI tools." and the site carries no copyright
   line, following the app's art-rights log (do not present the art as human-made; claim no exclusive rights
   in it).
 - Only generic badges are shown (ranks, medals, starter packs). The weekly-boss and animal-avatar badges are
@@ -157,6 +175,9 @@ Agent (to confirm at the first review):
   because several of its fixed rules contradict the owner's (it bans violet, wants stand-in photographs and
   its own kit files).
 - `robots.txt` and `sitemap.xml` were added. The preview server uses port 4321.
+- "Who it is for" on the combined version reads "For everyone 13 and over", not "For everyone": the age
+  comes from the app's description ("ProvenXP is for people 13 and over"), and the app's store paperwork
+  says it is not aimed at children.
 - The second copy (Taste Skill fully used) still follows the content rules: facts only from the app, the
   app's claims rules, "Coming soon to Google Play" with no store link, no invented reviews or numbers, and
   only art that ships in the app for anything that shows the game. This is the agent's reading of
