@@ -67,7 +67,26 @@ This file is public: it holds no private notes.
      version does not follow, plus the faults that come from the owner's decisions (the growing isle, no
      store button).
    - Not checked on any version: a real phone, other browsers, a keyboard walk-through, a screen reader.
-   - Waiting for the owner to choose which of the three goes forward.
+   - **The owner chose the combined version on 2026-12-02 and asked for six changes** (see Decisions).
+     They are made on `versions/combined` (commit `dfbec5f`), not pushed or merged.
+   - **Whole-site check of that version, 2026-12-02, after the changes:**
+     - Both pages: tags balanced, no duplicate ids, every link, anchor and picture resolves, one h1, no
+       skipped heading levels, every picture has its size and a description, none of the never-write
+       phrases, no outside address besides the privacy policy.
+     - Looked at 1440, 1024, 768, 390 and 320 px, with reduced motion at 390, and the 404 page at a deep
+       address. No sideways scroll at any width. In Chrome: no console messages, every request goes to
+       the site itself, no cookies or local storage.
+     - Keyboard: the skip link shows and works, focus is visible on every link and question, the tab
+       order follows the page, a question opens with Enter.
+     - Copy check 0 FAIL on both pages. Performance check: no long tasks, no layout shift, no broken
+       requests; its three faults are the 335 KB of fonts, the hero pictures loading at once (on
+       purpose) and small pictures shown from full-size originals. Consistency check 87 FAIL, 26 WARN,
+       the same kinds as before the changes.
+     - Left as they are: at 320 px the three step cards are cramped; on phones the last hero pair sits
+       alone and the rank badges break four and three; phones download full-size isle pictures for
+       small thumbnails (smaller copies would save weight).
+     - Not checked: a real phone, browsers other than Chrome, a screen reader.
+   - Waiting for the owner's word to make this version the published page.
 2. Owner chooses the contact email for the footer (it goes into both `index.html` and `404.html`).
 3. Switch on Enforce HTTPS once the certificate exists.
 4. **Polish pass with Impeccable** (<https://github.com/pbakaus/impeccable>) after the owner's first review
