@@ -12,8 +12,10 @@ This file is public: it holds no private notes.
   after the DNS records went in); then **Enforce HTTPS** is switched on in the repository's Pages settings.
   If it does not arrive within a day, saving the custom domain again in the Pages settings asks GitHub for
   it afresh.
-- **Home page:** `index.html` and `404.html` built and pushed to `main` on 2026-12-02 after the owner saw
-  the phone and desktop screenshots and said "push." The site is live.
+- **Home page:** the combined version (the third of three, see Next and Decisions) is the published page
+  since 2026-12-02, on the owner's word ("Yes, publish it"). The first build, which was live earlier the
+  same day, is kept as the branch `versions/first-build`, and the Taste Skill copy as
+  `versions/taste-skill-copy`.
 - **Contact:** the footer has a place for a contact address; the owner has not chosen it yet. The page was
   published without it.
 - **Taste Skill on the first build (checked 2026-12-02, after publishing):** the page was written with the
@@ -86,7 +88,7 @@ This file is public: it holds no private notes.
        alone and the rank badges break four and three; phones download full-size isle pictures for
        small thumbnails (smaller copies would save weight).
      - Not checked: a real phone, browsers other than Chrome, a screen reader.
-   - Waiting for the owner's word to make this version the published page.
+   - **Published on 2026-12-02:** merged into `main` and pushed on the owner's word.
 2. Owner chooses the contact email for the footer (it goes into both `index.html` and `404.html`).
 3. Switch on Enforce HTTPS once the certificate exists.
 4. **Polish pass with Impeccable** (<https://github.com/pbakaus/impeccable>) after the owner's first review
@@ -175,6 +177,8 @@ Owner:
   6. "get rid of this text 'The game's art was made with the help of AI tools.' why are you even showing
      that?" The line was an agent's choice, not a requirement, and is removed from both pages. The rule
      stays that the art is never called hand-drawn or human-made.
+- After those changes and a check of the whole site: "Yes, publish it". The combined version was merged
+  into `main` and pushed on 2026-12-02. It replaces the first build as the published page.
 
 Agent (to confirm at the first review):
 
