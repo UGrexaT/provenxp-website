@@ -37,6 +37,18 @@ This file is public: it holds no private notes.
 1. **A second copy of the site, built with Taste Skill fully used** (owner, 2026-12-02), on its own branch
    (`claude/taste-skill-copy-a41832`) and not published. The owner then compares the two and chooses. Until then the
    published page stays as it is.
+   - **Built on 2026-12-02** (commit `c385aa8` on that branch, not pushed or merged). The skill dealt a
+     near-black plum page with one pink action colour, the fonts Sora and Figtree (downloaded from Google
+     Fonts and hosted in the site), one section per screen, a light effect behind the first screen and two
+     "moments". Its pictures are put together from the app's art (several isles in one picture).
+   - **Not complete in one respect:** the skill's finish gate was never armed. The app's permission check
+     refused the arming command, and because the skill's deal command also arms the gate, the palette and
+     fonts were drawn from the skill's own lists by a small script instead. The skill's checkers were run
+     by hand: copy check 0 FAIL; consistency 0 FAIL and 51 WARN at five widths when the checker is given
+     the game's own nouns as its product words (1 FAIL on headings without them); layout check no
+     findings; performance 2 FAIL that are one false alarm, and the page is heavier (1.8 MB of pictures on
+     desktop, 1.2 MB on a phone).
+   - Waiting for the owner to compare the two and choose.
 2. Owner chooses the contact email for the footer (it goes into both `index.html` and `404.html`).
 3. Switch on Enforce HTTPS once the certificate exists.
 4. **Polish pass with Impeccable** (<https://github.com/pbakaus/impeccable>) after the owner's first review
