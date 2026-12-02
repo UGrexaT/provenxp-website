@@ -328,8 +328,11 @@ a:hover { text-decoration-thickness: 2px; color: var(--level-strong); }
 .classes { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: var(--s-lg) var(--s-md); }
 .classes li { width: calc((100% - var(--s-md)) / 2); display: flex; flex-direction: column; align-items: center; gap: var(--s-sm); }
 .classes__pair { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-xs); width: 100%; }
-.classes img { width: 100%; aspect-ratio: 3 / 5; object-fit: cover; border-radius: var(--r-md); background: var(--surface-alt); border: 1px solid var(--border); }
-.classes span { font: 700 var(--t-small)/1.3 var(--f-head); text-align: center; }
+/* Each hero is shown from the boots up: the picture is enlarged in its frame and cut at the bottom.
+   The files are the app's own, unchanged. */
+.classes__frame { position: relative; display: block; width: 100%; aspect-ratio: 3 / 5; overflow: hidden; border-radius: var(--r-md); background: var(--surface-alt); border: 1px solid var(--border); }
+.classes__frame img { position: absolute; left: 0; top: -5.6%; width: 100%; height: 124%; object-fit: cover; object-position: 50% 0; }
+.classes li > span { font: 700 var(--t-small)/1.3 var(--f-head); text-align: center; }
 
 /* A world that grows with you: the night band */
 .night {
@@ -358,6 +361,7 @@ a:hover { text-decoration-thickness: 2px; color: var(--level-strong); }
 
 /* Who it is for */
 .who__text { font: 700 clamp(1.375rem, 1.1rem + 1.2vw, 2rem)/1.3 var(--f-head); max-width: 34ch; margin-bottom: var(--s-lg); }
+.who__text + p { max-width: var(--measure); margin-bottom: var(--s-lg); }
 
 /* Your data, plainly */
 .data__balloon { width: 56px; }
@@ -396,10 +400,9 @@ a:hover { text-decoration-thickness: 2px; color: var(--level-strong); }
 .closing__art img { width: min(70%, 420px); margin-inline: auto; }
 
 /* Footer */
-.site-footer { background: var(--surface); padding-block: var(--s-xxl); font-size: var(--t-small); }
+.site-footer { background: var(--surface); border-top: 1px solid var(--border); padding-block: var(--s-xxl); font-size: var(--t-small); }
 .site-footer__row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-sm) var(--s-xl); }
 .site-footer__links { display: flex; flex-wrap: wrap; gap: var(--s-xl); }
-.site-footer__note { color: var(--text-faint); width: 100%; }
 
 /* 404 */
 .lost { min-height: 100vh; min-height: 100svh; display: flex; align-items: center; padding: calc(var(--header-h) + var(--s-xxl)) 0 var(--pad); }

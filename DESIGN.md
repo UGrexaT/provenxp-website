@@ -59,7 +59,8 @@ Night (the app's night mode), for the one "sky turns to night" band: sky `#141A4
 Rules:
 
 - Body text (paragraphs, list items, answers) is `--text`. `--text-muted` is for captions, labels, the line
-  above the headline and the quieter half of a two-tone heading; `--text-faint` for the footer note. All of
+  above the headline and the quieter half of a two-tone heading; `--text-faint` for hints (no element uses it now that the footer has no
+  art line). All of
   these pass 4.5:1 on `--surface`, `--surface-alt`, frosted glass and the page sky in the app's own tests.
 - White text only on a `*-strong` fill, on the top of the deep sky, or on the night band.
 - The `*-text` shades are for coloured words on light surfaces; the bright fills are for shapes only.
@@ -151,7 +152,8 @@ Left and right content edges are equal at every width.
   to `--action-text`, press moves 1 px. At most one per screen. Used for in-page moves only while there is no
   store link: "See how it works" in the hero, "Go to the ProvenXP home page" on the 404 page.
 - **Hero.** A small line above the headline saying what it is ("A habit tracker game for Android", Small,
-  700, `--text-muted`), the h1, the introduction, "Free to play, with optional ads.", then the button and the
+  700, `--text-muted`), the h1, the introduction, "Free to play." (the owner shortened it on 2026-12-02; the ads are
+  described under "Your data, plainly"), then the button and the
   status pill side by side (they wrap on narrow phones). The pill shows at every width.
 - **Text link.** `--level-text`, underlined, underline thickens on hover. Visible focus ring: 3 px
   `--level` outline with a 2 px offset on every focusable element.
@@ -175,8 +177,11 @@ Left and right content edges are equal at every width.
 - **Modes table.** A real `<table>` in a card: modes as columns, features as rows. "Yes" is a mint circle with
   a tick, "No" a short lavender dash; the words stay in the markup for screen readers. Under it, the Chill
   line and the Hardcore sentence.
-- **Hero pairs.** Each class is a pair of portraits (woman, man) 3:5, cropped at the sides only, on
-  `--surface-alt` with a `--border` hairline, and the class name 8 px under them. Below 960 px the pair sits
+- **Hero pairs.** Each class is a pair of portraits (woman, man), each in a `.classes__frame`: a 3:5 box on
+  `--surface-alt` with a `--border` hairline and rounded corners that clips its picture. Portraits are shown
+  from the boots up (2026-12-02): the picture is enlarged to 124% of the frame's height, moved up 5.6% and
+  cut at the bottom, the same for all fourteen, and the sides are cropped by `object-fit: cover`. The files
+  stay the app's own, unchanged. The class name sits 8 px under the pair. Below 960 px the pair sits
   side by side: two classes across on phones, three from 560 px, four from 768 px, rows starting on the left.
   From 960 px all seven classes stand in one row, the woman above the man.
 - **Data and questions.** Both are splits: the heading (and, for data, the balloon and the privacy policy
@@ -188,8 +193,14 @@ Left and right content edges are equal at every width.
   position (`--track-on-sky` empty, `--level` filled, the current one larger).
 - **Question.** A `<details>` with a `<summary>` at least 44 px tall, a plus that turns into a minus, the
   answer in Body type. Works without JavaScript.
-- **Footer.** Quiet: the wordmark, the privacy policy link, the contact, the art notice. Small type on the
-  sky's last stop or on `--surface`.
+- **Footer.** Quiet: the wordmark, the privacy policy link and the contact. No line about the art
+  (2026-12-02). Small type on `--surface` with a 1 px `--border` line on top, because the section above it,
+  "Your data, plainly", is also `--surface`.
+- **Section order (home page).** Hero, how it works, proof, rank, habits, goals, modes, heroes, world,
+  rewards, who it is for, questions and answers, the closing call, "Your data, plainly", footer. "Your data,
+  plainly" is the last section (owner, 2026-12-02); the questions that touch it link to `#data`.
+- **Who it is for.** The statement line "For everyone 13 and over." (the `.who__text` display line), then a
+  normal paragraph of examples, then the Lead line.
 
 ## Motion
 
@@ -213,7 +224,8 @@ Left and right content edges are equal at every width.
 - Use only files under `assets/img/`, each listed in [SOURCES.md](SOURCES.md). They are byte-for-byte copies
   of the app's files, except the icon sizes and `share.jpg`, which are made from them.
 - Always set `width` and `height`. `loading="lazy"` and `decoding="async"` below the first screen.
-- Never stretch a picture above its source size, crop into a character, recolour, or add text on top.
+- Never stretch a picture above its source size, crop into a character, recolour, or add text on top. The one
+  exception is the hero portraits, shown from the boots up (see "Hero pairs").
 - No caption that explains or apologises for a picture. `alt` says what it shows; decoration gets `alt=""`.
 
 ## Accessibility
