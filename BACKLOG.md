@@ -48,7 +48,10 @@ This file is public: it holds no private notes.
      the game's own nouns as its product words (1 FAIL on headings without them); layout check no
      findings; performance 2 FAIL that are one false alarm, and the page is heavier (1.8 MB of pictures on
      desktop, 1.2 MB on a phone).
-   - Waiting for the owner to compare the two and choose.
+   - **The owner compared them on 2026-12-02 and asked for a third, combined version** (see Decisions): the
+     published page's look on the copy's structure. It is built on its own branch and is not published.
+     The two earlier versions are kept as the local branches `versions/first-build` (the page as
+     published) and `versions/taste-skill-copy`.
 2. Owner chooses the contact email for the footer (it goes into both `index.html` and `404.html`).
 3. Switch on Enforce HTTPS once the certificate exists.
 4. **Polish pass with Impeccable** (<https://github.com/pbakaus/impeccable>) after the owner's first review
@@ -114,6 +117,12 @@ Owner:
   copy only, the design rules of AGENTS.md and DESIGN.md do not bind the skill: its own palette, fonts,
   layouts, effects, kit and finish gate are allowed. Nothing from that branch goes to `main` until the
   owner has compared the two and decided.
+- After seeing both side by side, and the agent's view that the published page has the right identity and
+  the copy the better layout: "yes build that combined version, do that as separate one so we don't lose
+  those 2 versions". The combined version keeps the published page's look (the app's colours and fonts,
+  the isle that grows with the scroll, the app's pictures unchanged) and takes the copy's structure (one
+  idea per screen, a picture for every feature, the modes as a table, larger headings). It is a third
+  branch; the first two stay as they are. Nothing new is published until the owner chooses.
 
 Agent (to confirm at the first review):
 
