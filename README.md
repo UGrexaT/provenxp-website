@@ -2,24 +2,32 @@
 
 Official public website for ProvenXP, the life RPG app (Android package `com.provenxp.app`), served at `provenxp.com`.
 
-A dependency-free static site on GitHub Pages: plain HTML, no build step.
+A dependency-free static site on GitHub Pages: plain HTML and CSS with a little JavaScript, no build step.
 
 ## What is here
 
+- `index.html`, `404.html`: the home page and the not-found page, with `assets/` (one stylesheet, one script, the
+  app's fonts and art).
 - `CNAME`: the custom domain, `provenxp.com`.
 - `app-ads.txt`: the AdMob seller line. AdMob reads it from the root of the domain given as the website in the app's
-  Google Play contact details, so the site must be listed there before ads are served.
+  Google Play contact details. Without it ad serving is limited, not switched off.
+- `robots.txt`, `sitemap.xml`: for search engines.
 - `.nojekyll`: GitHub Pages serves the files as they are (no Jekyll), so this README never becomes the home page.
+- `preview-server.mjs`: the local preview (`node preview-server.mjs`, then <http://localhost:4321/>).
+- [AGENTS.md](AGENTS.md): the rules for anyone, person or agent, who changes this site. [DESIGN.md](DESIGN.md): the
+  design system. [SOURCES.md](SOURCES.md): where each text and picture came from. [BACKLOG.md](BACKLOG.md): status,
+  decisions and what is next.
 
-There are no pages yet; the root answers with GitHub's 404 until `index.html` exists. Planned: a home page and the
-privacy policy, later the terms of use, coin terms, community rules and account-deletion pages. Until the privacy policy
-moves here it stays at <https://ugrexat.github.io/provenxp-privacy/>.
+The privacy policy stays at <https://ugrexat.github.io/provenxp-privacy/> for now; the site links to it. Planned
+later: the terms of use, coin terms, community rules and account-deletion pages.
 
 ## Deployment
 
-GitHub Pages deploys the `main` branch, repository root. A push to `main` is live within a few minutes.
+GitHub Pages deploys the `main` branch, repository root. A push to `main` is live within a few minutes, so changes
+are committed locally and pushed only after the owner has seen them.
 
-DNS for `provenxp.com` is on Cloudflare. The website records, all **DNS only** (grey cloud), as GitHub Pages documents:
+DNS for `provenxp.com` is on Cloudflare. The website records, all **DNS only** (grey cloud), as GitHub Pages
+documents (added 2026-12-02):
 
 | Type | Name | Content |
 | --- | --- | --- |

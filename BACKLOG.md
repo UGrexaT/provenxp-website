@@ -1,0 +1,96 @@
+# Backlog
+
+Status, the owner's decisions and what is next for the ProvenXP website. Newest first inside each section.
+This file is public: it holds no private notes.
+
+## Status (2026-12-02)
+
+- **Domain:** the website DNS records for `provenxp.com` were added on Cloudflare on 2026-12-02 (four A,
+  four AAAA, the `www` CNAME, all DNS only). The email records were not touched.
+  `http://provenxp.com/app-ads.txt` loads.
+- **HTTPS:** waiting for GitHub to issue the certificate (not issued yet when last checked on 2026-12-02,
+  after the DNS records went in); then **Enforce HTTPS** is switched on in the repository's Pages settings.
+  If it does not arrive within a day, saving the custom domain again in the Pages settings asks GitHub for
+  it afresh.
+- **Home page:** `index.html` and `404.html` built, committed locally, waiting for the owner's first
+  review. Not pushed.
+- **Contact:** the footer has a place for a contact address; the owner has not chosen it yet.
+
+## Next
+
+1. Owner reviews the home page (phone and desktop screenshots), then says whether to push.
+2. Owner chooses the contact email for the footer.
+3. Switch on Enforce HTTPS once the certificate exists.
+4. **Polish pass with Impeccable** (<https://github.com/pbakaus/impeccable>) after the owner's first review
+   (owner, 2026-12-02: "Later, not now"). Read its skill file and scripts before installing, install it for
+   this project only, and keep DESIGN.md as the authority.
+5. App screenshots: add them when the new ones exist (the old store screenshots and feature graphic are
+   being replaced and must not be used).
+6. When the app is public on Google Play: replace "Coming soon to Google Play" with the store link and
+   badge, and add structured data for the app.
+7. Smaller font files. The fonts are served as the app's own TrueType files (about 340 KB for three). A
+   WOFF2 copy would be smaller; it needs a font tool that is not on the owner's machine. Quicksand's licence
+   reserves its name, so under that name it may only be compressed, not cut down to fewer characters.
+8. Later pages, as the app needs them (see README.md). The privacy policy may move here from its GitHub
+   address.
+9. At the app's release, read the description again (see SOURCES.md) and bring the page up to date. The
+   app's own notes say its counts ("More than 60 achievements and 20 titles") are recounted at release.
+10. Checks not done yet on the first build: a keyboard walk-through, a screen reader, an HTML validator, and
+    a real iPhone (the first screen relies on `position: sticky` and `svh` units).
+
+## Decisions
+
+Owner's decisions, in the owner's words where quoted. "Agent" marks a choice an agent made that the owner
+has not confirmed yet.
+
+### 2026-12-02: the first build of the site
+
+Owner:
+
+- The site is the public website for the Android app ProvenXP: plain HTML and CSS with a little JavaScript,
+  mobile first, fast, images resized for the web. A home page and a matching 404 page. The home page shows
+  what the app is, how it works, the main features and a short FAQ.
+- **Source of truth is the app's repository.** "Take every fact, text, colour and picture from there; don't
+  invent any." Read only, from `origin/main`. Use only art that ships in the app; read the art-rights log
+  first. Not to be used: the old store screenshots and feature graphic, the out-of-date art guide, QA
+  images, any drawn art. "Leave app screenshots out until the new ones exist."
+- **Describe only the free release:** "a free game with optional rewarded ads. No accounts, cloud save,
+  boards, subscription, token store or AI quest builder."
+- **Not on Google Play yet:** "say 'Coming soon to Google Play', with no store link or badge."
+- "No invented reviews, ratings or player numbers. No analytics, cookies or tracking."
+- **Main visual:** "the isle grows as you scroll, from Newcomer (sapling) to Legend (sky palace)", using the
+  seven day isle pictures faded in place. "No animation library and no AI video. With reduced motion on,
+  show it without animation."
+- **Look:** the app's own colours and the fonts Nunito and Quicksand, hosted in this repository. DESIGN.md
+  is "our own design system ... taken from the app, not from another brand".
+- **Design skill:** Taste Skill (`design-taste-frontend`), installed for this project only. "Where it
+  disagrees with this prompt or DESIGN.md, ours win: the app's own colours and fonts, no stock or stand-in
+  photos, no shader effects."
+- **Footer:** the privacy policy link and a contact. "Ask me which email to show."
+- The privacy policy "stays at its GitHub address for now" (<https://ugrexat.github.io/provenxp-privacy/>).
+- README correction: without `app-ads.txt`, ads are limited, not off.
+- **Publishing:** "Pushing to main publishes the site. Commit locally, show me phone and desktop
+  screenshots, and wait for my OK before you push."
+- DNS: add the website records as DNS only; never change or delete the email records; switch on Enforce
+  HTTPS once the certificate exists.
+- "This repo is public, including AGENTS.md and BACKLOG.md: no secrets, private notes, personal details or
+  internal docs."
+- Polishing with Impeccable comes after the first review, not now.
+
+Agent (to confirm at the first review):
+
+- The first screen is the isle stage itself: the headline stays in place while the isle grows through the
+  seven ranks, then the page moves on.
+- Fonts are the exact files the app bundles, unchanged (Quicksand 700, Nunito 600 and 700), with their
+  licence files beside them.
+- The footer says "The game's art was made with the help of AI tools." and the site carries no copyright
+  line, following the app's art-rights log (do not present the art as human-made; claim no exclusive rights
+  in it).
+- Only generic badges are shown (ranks, medals, starter packs). The weekly-boss and animal-avatar badges are
+  left out.
+- `share.jpg` (the picture shown when the link is shared) is composed from the app's sky colours, the
+  Legend isle, two clouds, the icon, the name and the store's short description.
+- Taste Skill is used for its guidance and its checkers are run by hand; its finish gate is left unarmed,
+  because several of its fixed rules contradict the owner's (it bans violet, wants stand-in photographs and
+  its own kit files).
+- `robots.txt` and `sitemap.xml` were added. The preview server uses port 4321.

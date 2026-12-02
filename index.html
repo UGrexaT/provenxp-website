@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProvenXP: Habit Tracker Game for Android</title>
+<meta name="description" content="Turn habits into quests in a habit tracker game where you prove what you did. Free to play, with optional ads. Coming soon to Google Play.">
+<link rel="canonical" href="https://provenxp.com/">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#D9E8FF">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ProvenXP">
+<meta property="og:title" content="ProvenXP: Habit Tracker Game">
+<meta property="og:description" content="Turn habits into quests in a habit tracker game where you prove what you did.">
+<meta property="og:url" content="https://provenxp.com/">
+<meta property="og:image" content="https://provenxp.com/assets/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The ProvenXP app icon and a floating isle with a windmill, a lighthouse, a castle and a sky palace.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ProvenXP: Habit Tracker Game">
+<meta name="twitter:description" content="Turn habits into quests in a habit tracker game where you prove what you did.">
+<meta name="twitter:image" content="https://provenxp.com/assets/img/share.jpg">
+<meta name="twitter:image:alt" content="The ProvenXP app icon and a floating isle with a windmill, a lighthouse, a castle and a sky palace.">
+<link rel="icon" href="/assets/img/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="icon" href="/assets/img/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/Quicksand_700Bold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="/assets/fonts/Nunito_600SemiBold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/assets/css/styles.css">
+<script src="/assets/js/site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap site-header__row">
+    <a class="brand" href="/" aria-label="ProvenXP home">
+      <img class="brand__icon" src="/assets/img/icon-192.png" width="192" height="192" alt="">
+      <span class="brand__name">ProvenXP</span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="#how">How it works</a></li>
+        <li class="site-nav__opt"><a href="#modes">Modes</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+    <p class="pill pill--header"><span class="pill__dot" aria-hidden="true"></span>Coming soon to Google Play</p>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="hero__pin">
+      <div class="wrap hero__grid">
+        <div class="hero__text">
+          <h1 id="hero-title">A habit tracker game where you prove what you did</h1>
+          <p class="hero__lead">Turn the things you want to do into quests. Finish them to earn XP and coins, level up your hero and watch your own floating isle grow.</p>
+          <p class="hero__free">Free to play, with optional ads.</p>
+          <p class="pill pill--hero"><span class="pill__dot" aria-hidden="true"></span>Coming soon to Google Play</p>
+        </div>
+
+        <div class="stage" aria-hidden="true">
+          <img class="cloud cloud--a" src="/assets/img/scenes/cloud-day-0.webp" width="330" height="142" alt="">
+          <img class="cloud cloud--b" src="/assets/img/scenes/cloud-day-1.webp" width="250" height="122" alt="">
+          <div class="stage__frame">
+            <img class="stage__img" src="/assets/img/isle/isle-day-s1.webp" width="756" height="650" alt="" fetchpriority="high">
+            <img class="stage__img" src="/assets/img/isle/isle-day-s2.webp" width="756" height="650" alt="" fetchpriority="low" decoding="async">
+            <img class="stage__img" src="/assets/img/isle/isle-day-s3.webp" width="756" height="650" alt="" fetchpriority="low" decoding="async">
+            <img class="stage__img" src="/assets/img/isle/isle-day-s4.webp" width="756" height="650" alt="" fetchpriority="low" decoding="async">
+            <img class="stage__img" src="/assets/img/isle/isle-day-s5.webp" width="756" height="650" alt="" fetchpriority="low" decoding="async">
+            <img class="stage__img" src="/assets/img/isle/isle-day-s6.webp" width="756" height="650" alt="" fetchpriority="low" decoding="async">
+            <img class="stage__img" src="/assets/img/isle/isle-day-s7.webp" width="756" height="650" alt="" fetchpriority="low" decoding="async">
+          </div>
+          <div class="stage__bar">
+            <div class="stage__caption">
+              <span class="stage__badges">
+                <img src="/assets/img/badges/rank-newcomer.webp" width="192" height="192" alt="">
+                <img src="/assets/img/badges/rank-initiate.webp" width="192" height="192" alt="">
+                <img src="/assets/img/badges/rank-apprentice.webp" width="192" height="192" alt="">
+                <img src="/assets/img/badges/rank-adventurer.webp" width="192" height="192" alt="">
+                <img src="/assets/img/badges/rank-veteran.webp" width="192" height="192" alt="">
+                <img src="/assets/img/badges/rank-champion.webp" width="192" height="192" alt="">
+                <img src="/assets/img/badges/rank-legend.webp" width="192" height="192" alt="">
+              </span>
+              <span class="stage__words">
+                <span class="stage__rank">Legend</span>
+                <span class="stage__place">Isle with a sky palace</span>
+              </span>
+            </div>
+            <ol class="dots">
+              <li></li><li></li><li></li><li></li><li></li><li></li><li></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <ol class="ranks" aria-label="The seven ranks and their isles">
+        <li><img src="/assets/img/isle/isle-day-s1.webp" width="756" height="650" alt="Floating isle with a sapling" loading="lazy" decoding="async"><span class="ranks__name">Newcomer</span><span class="ranks__place">Isle with a sapling</span></li>
+        <li><img src="/assets/img/isle/isle-day-s2.webp" width="756" height="650" alt="Floating isle with a tent" loading="lazy" decoding="async"><span class="ranks__name">Initiate</span><span class="ranks__place">Isle with a tent</span></li>
+        <li><img src="/assets/img/isle/isle-day-s3.webp" width="756" height="650" alt="Floating isle with a house" loading="lazy" decoding="async"><span class="ranks__name">Apprentice</span><span class="ranks__place">Isle with a house</span></li>
+        <li><img src="/assets/img/isle/isle-day-s4.webp" width="756" height="650" alt="Floating isle with a windmill" loading="lazy" decoding="async"><span class="ranks__name">Adventurer</span><span class="ranks__place">Isle with a windmill</span></li>
+        <li><img src="/assets/img/isle/isle-day-s5.webp" width="756" height="650" alt="Floating isle with a lighthouse" loading="lazy" decoding="async"><span class="ranks__name">Veteran</span><span class="ranks__place">Isle with a lighthouse</span></li>
+        <li><img src="/assets/img/isle/isle-day-s6.webp" width="756" height="650" alt="Floating isle with a castle" loading="lazy" decoding="async"><span class="ranks__name">Champion</span><span class="ranks__place">Isle with a castle</span></li>
+        <li><img src="/assets/img/isle/isle-day-s7.webp" width="756" height="650" alt="Floating isle with a sky palace" loading="lazy" decoding="async"><span class="ranks__name">Legend</span><span class="ranks__place">Isle with a sky palace</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band" id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <h2 id="how-title">How it works</h2>
+      <ol class="steps">
+        <li class="step">
+          <div class="step__art">
+            <img src="/assets/img/badges/template-pack-students.webp" width="192" height="192" alt="Students starter pack" loading="lazy" decoding="async">
+            <img src="/assets/img/badges/template-pack-fitness.webp" width="192" height="192" alt="Fitness starter pack" loading="lazy" decoding="async">
+            <img src="/assets/img/badges/template-skill-guitar.webp" width="192" height="192" alt="Guitar skill badge" loading="lazy" decoding="async">
+          </div>
+          <span class="step__num" aria-hidden="true">1</span>
+          <h3>Pick a quest</h3>
+          <p>Pick a starter pack, or type what you want to do, like “Study 45 min every day”. The quest builder suggests a type, difficulty, life stat and proof method, right on your phone.</p>
+        </li>
+        <li class="step">
+          <div class="step__art">
+            <img src="/assets/img/badges/achievement-first_step.webp" width="192" height="192" alt="First step achievement badge" loading="lazy" decoding="async">
+            <img src="/assets/img/badges/achievement-proof_streak_7.webp" width="192" height="192" alt="Proof streak achievement badge" loading="lazy" decoding="async">
+          </div>
+          <span class="step__num" aria-hidden="true">2</span>
+          <h3>Do it and prove it</h3>
+          <p>Prove it with a focus timer or a check-in, or tick it on trust.</p>
+        </li>
+        <li class="step">
+          <div class="step__art">
+            <img src="/assets/img/badges/rank-newcomer.webp" width="192" height="192" alt="Newcomer rank badge" loading="lazy" decoding="async">
+            <img src="/assets/img/badges/rank-initiate.webp" width="192" height="192" alt="Initiate rank badge" loading="lazy" decoding="async">
+            <img src="/assets/img/badges/rank-apprentice.webp" width="192" height="192" alt="Apprentice rank badge" loading="lazy" decoding="async">
+          </div>
+          <span class="step__num" aria-hidden="true">3</span>
+          <h3>Level up</h3>
+          <p>Earn XP, level up and climb the ranks.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band band--sheet" id="proof" aria-labelledby="proof-title">
+    <div class="wrap proof">
+      <div class="proof__intro">
+        <h2 id="proof-title">Prove what you did</h2>
+        <p class="lead">Most habit apps let you tick a box. ProvenXP also lets you prove it.</p>
+        <p>Your phone checks the proof. Proven effort earns more XP and fills your rank.</p>
+        <ul class="compare">
+          <li class="compare__item">
+            <img src="/assets/img/badges/achievement-level_10.webp" width="192" height="192" alt="" loading="lazy" decoding="async">
+            <p><strong>Your level</strong> shows all your progress.</p>
+          </li>
+          <li class="compare__item compare__item--rank">
+            <img src="/assets/img/badges/rank-legend.webp" width="192" height="192" alt="" loading="lazy" decoding="async">
+            <p><strong>Your rank</strong> counts only what you proved, and never goes down.</p>
+          </li>
+        </ul>
+        <p class="tagline">That is why ProvenXP is the life RPG where your rank is real.</p>
+      </div>
+      <ul class="methods">
+        <li class="card method">
+          <div class="method__art method__art--lantern">
+            <img src="/assets/img/scenes/focus-lantern-day-lit.webp" width="384" height="384" alt="A lit lantern, the focus timer" loading="lazy" decoding="async">
+          </div>
+          <div>
+            <h3>Focus timer</h3>
+            <p>Run a focus timer for a study session, reading or a deep-work block.</p>
+          </div>
+        </li>
+        <li class="card method">
+          <div class="method__art">
+            <img src="/assets/img/badges/achievement-regular_spot_10.webp" width="192" height="192" alt="Regular spot achievement badge, a map pin" loading="lazy" decoding="async">
+          </div>
+          <div>
+            <h3>Check-in</h3>
+            <p>Check in at a place, like the gym, and stay for your workout.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band" id="habits" aria-labelledby="habits-title">
+    <div class="wrap">
+      <div class="head-row">
+        <h2 id="habits-title">Build habits that stick</h2>
+        <div class="badge-row">
+          <img src="/assets/img/badges/achievement-streak_7.webp" width="192" height="192" alt="7-day streak achievement badge" loading="lazy" decoding="async">
+          <img src="/assets/img/badges/achievement-streak_30.webp" width="192" height="192" alt="30-day streak achievement badge" loading="lazy" decoding="async">
+          <img src="/assets/img/badges/achievement-perfect_day.webp" width="192" height="192" alt="Perfect day achievement badge" loading="lazy" decoding="async">
+          <img src="/assets/img/badges/achievement-weekly_goal_4.webp" width="192" height="192" alt="Weekly goal achievement badge" loading="lazy" decoding="async">
+        </div>
+      </div>
+      <ul class="ticks">
+        <li>Daily habits with streaks and weekday schedules</li>
+        <li>Reminders at the time you choose</li>
+        <li>Time off for holidays and sick days, so a break does not wreck your streak</li>
+        <li>A weekly goal of proven days and a week-in-review card</li>
+        <li>A welcome-back bonus when you return after a break</li>
+        <li>Undo for the tick you did not mean</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band" id="goals" aria-labelledby="goals-title">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <h2 id="goals-title">Turn big goals into quests</h2>
+          <ul class="quests">
+            <li><img src="/assets/img/badges/achievement-first_step.webp" width="192" height="192" alt="" loading="lazy" decoding="async"><span><strong>Side quests</strong> for one-off tasks</span></li>
+            <li><img src="/assets/img/badges/achievement-main_1.webp" width="192" height="192" alt="" loading="lazy" decoding="async"><span><strong>Main quests</strong> broken into milestones</span></li>
+            <li><img src="/assets/img/badges/achievement-skill_5.webp" width="192" height="192" alt="" loading="lazy" decoding="async"><span><strong>Skill trees</strong> for the things you practise</span></li>
+            <li><img src="/assets/img/badges/achievement-campaign_1.webp" width="192" height="192" alt="" loading="lazy" decoding="async"><span><strong>Campaigns</strong> for projects with several steps</span></li>
+            <li><img src="/assets/img/badges/achievement-trophy_1.webp" width="192" height="192" alt="" loading="lazy" decoding="async"><span><strong>Trophies:</strong> log real-life wins in your own Hall of Fame</span></li>
+          </ul>
+        </div>
+        <div class="split__art">
+          <img src="/assets/img/scenes/campaign-day-finish.webp" width="440" height="418" alt="A campaign isle with a stone archway at the finish" loading="lazy" decoding="async">
+        </div>
+      </div>
+      <div class="card progress">
+        <img src="/assets/img/badges/achievement-all_stats.webp" width="192" height="192" alt="" loading="lazy" decoding="async">
+        <div>
+          <h3>See your progress</h3>
+          <p>Stats with an activity map and XP per week, and shareable cards for your hero and wins.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band--sheet" id="modes" aria-labelledby="modes-title">
+    <div class="wrap">
+      <h2 id="modes-title">Play at your pace</h2>
+      <ul class="modes">
+        <li class="card mode">
+          <h3>Chill</h3>
+          <p class="chips" aria-hidden="true"><span class="chip chip--level">XP</span><span class="chip chip--level">Levels</span><span class="chip chip--streak">Streaks</span></p>
+          <p>XP, levels and streaks with no pressure.</p>
+        </li>
+        <li class="card mode">
+          <h3>RPG</h3>
+          <p class="chips" aria-hidden="true"><span class="chip">Life stats</span><span class="chip chip--loot">Loot</span><span class="chip chip--coin">Rest days</span></p>
+          <p>Adds life stats, loot and rest days you can buy with coins.</p>
+        </li>
+        <li class="card mode">
+          <h3>Hardcore</h3>
+          <p class="chips" aria-hidden="true"><span class="chip chip--action">HP</span></p>
+          <p>Adds HP. Miss a scheduled habit and you lose health; finish things and you heal. Stay away for days and your level slips until you win it back. Your rank and proven XP are never touched.</p>
+        </li>
+      </ul>
+      <p class="note">New features open one at a time over your first days, so the app never feels overwhelming. Modes can be switched any time in Settings.</p>
+    </div>
+  </section>
+
+  <section class="band" id="heroes" aria-labelledby="heroes-title">
+    <div class="wrap">
+      <h2 id="heroes-title">Choose your hero</h2>
+      <p class="lead">Heroes come in seven classes, each as a man or a woman.</p>
+      <ul class="classes">
+        <li><img src="/assets/img/heroes/starter-knight-woman.webp" width="360" height="360" alt="Knight hero, a woman in armour" loading="lazy" decoding="async"><span>Knight</span></li>
+        <li><img src="/assets/img/heroes/starter-scholar-man.webp" width="360" height="360" alt="Scholar hero, a man" loading="lazy" decoding="async"><span>Scholar</span></li>
+        <li><img src="/assets/img/heroes/starter-blacksmith-woman.webp" width="360" height="360" alt="Blacksmith hero, a woman" loading="lazy" decoding="async"><span>Blacksmith</span></li>
+        <li><img src="/assets/img/heroes/starter-explorer-man.webp" width="360" height="360" alt="Explorer hero, a man" loading="lazy" decoding="async"><span>Explorer</span></li>
+        <li><img src="/assets/img/heroes/starter-sky-pirate-woman.webp" width="360" height="360" alt="Sky pirate hero, a woman" loading="lazy" decoding="async"><span>Sky pirate</span></li>
+        <li><img src="/assets/img/heroes/starter-samurai-man.webp" width="360" height="360" alt="Samurai hero, a man" loading="lazy" decoding="async"><span>Samurai</span></li>
+        <li><img src="/assets/img/heroes/starter-viking-woman.webp" width="360" height="360" alt="Viking hero, a woman" loading="lazy" decoding="async"><span>Viking</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="night" id="world" aria-labelledby="world-title">
+    <div class="wrap split split--night">
+      <div>
+        <h2 id="world-title">A world that grows with you</h2>
+        <p class="lead">Showing up every day finally feels like progress you can see.</p>
+        <ul class="night__list">
+          <li>Your home isle grows as your rank rises, in 3D on phones that support it.</li>
+          <li>The sky turns to night in the evening.</li>
+          <li>Daily bounties and a weekly boss to beat.</li>
+        </ul>
+      </div>
+      <div class="split__art">
+        <img src="/assets/img/isle/isle-night-s7.webp" width="756" height="650" alt="The Legend isle at night, with lit windows in the lighthouse, castle and sky palace" loading="lazy" decoding="async">
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="rewards" aria-labelledby="rewards-title">
+    <div class="wrap">
+      <h2 id="rewards-title">Achievements, titles and a shop</h2>
+      <div class="pair">
+        <div class="card">
+          <h3>More than 60 achievements and 20 titles to earn</h3>
+          <div class="badge-grid">
+            <img src="/assets/img/badges/achievement-first_step.webp" width="192" height="192" alt="First step" loading="lazy" decoding="async">
+            <img src="/assets/img/badges/achievement-streak_7.webp" width="192" height="192" alt="7-day streak" loading="lazy" decoding="async">
+            <img src="/assets/img/badges/achievement-focus_10.webp" width="192" height="192" alt="Focus achievement" loading="lazy" decoding="async">
+            <img src="/assets/img/badges/achievement-proven_50.webp" width="192" height="192" alt="Proven achievement" loading="lazy" decoding="async">
+            <img src="/assets/img/badges/achievement-level_10.webp" width="192" height="192" alt="Level 10" loading="lazy" decoding="async">
+            <img src="/assets/img/badges/achievement-perfect_day.webp" width="192" height="192" alt="Perfect day" loading="lazy" decoding="async">
+            <img src="/assets/img/badges/achievement-streak_30.webp" width="192" height="192" alt="30-day streak" loading="lazy" decoding="async">
+            <img src="/assets/img/badges/achievement-trophy_1.webp" width="192" height="192" alt="First trophy" loading="lazy" decoding="async">
+            <img src="/assets/img/badges/title-t_proven.webp" width="192" height="192" alt="The Proven title banner" loading="lazy" decoding="async">
+          </div>
+        </div>
+        <div class="card shop">
+          <h3>A shop for the coins you earn</h3>
+          <img class="shop__art" src="/assets/img/scenes/market-isle-day.webp" width="504" height="504" alt="The market isle with a striped shop stall" loading="lazy" decoding="async">
+          <p>The coins you earn by playing buy avatars, frames, titles and isle decorations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="who" aria-labelledby="who-title">
+    <div class="wrap who">
+      <h2 id="who-title">Who it is for</h2>
+      <p class="who__text">Students building a study routine, people getting back into the gym, and gamers who want real life to level up too.</p>
+      <p class="lead">If a plain to-do list or habit tracker never kept you going, a habit tracker game might.</p>
+    </div>
+  </section>
+
+  <section class="band band--surface" id="data" aria-labelledby="data-title">
+    <div class="wrap">
+      <h2 id="data-title">Your data, plainly</h2>
+      <ul class="facts">
+        <li class="facts__row facts__row--ads">
+          <h3>Ads</h3>
+          <p>Ads are optional. You see one only if you tap to watch it, for extra coins or a bounty re-roll. Ads never change your XP, rank or proof.</p>
+          <img class="facts__balloon" src="/assets/img/scenes/balloon-day.webp" width="189" height="252" alt="The courier balloon that carries the optional ad" loading="lazy" decoding="async">
+        </li>
+        <li class="facts__row">
+          <h3>Your save</h3>
+          <p>There is no account to make. Your game is saved on your phone. Export a backup and restore it any time.</p>
+        </li>
+        <li class="facts__row">
+          <h3>Location</h3>
+          <p>Location is read only when you tap to save a place or check in. The check is done on your phone and we never receive your places: they are kept on your phone and in the backups you or your phone make.</p>
+        </li>
+        <li class="facts__row">
+          <h3>Crash reports and statistics</h3>
+          <p>Crash reports help us fix bugs and can be switched off in Settings. Our own usage statistics are sent only if you say yes. The ads come from Google, which receives some technical data from your phone when an ad loads. The privacy policy says what is sent, to whom and when.</p>
+        </li>
+        <li class="facts__row">
+          <h3>Age</h3>
+          <p>ProvenXP is for people 13 and over.</p>
+        </li>
+      </ul>
+      <p class="facts__link"><a href="https://ugrexat.github.io/provenxp-privacy/" rel="noopener">Privacy policy</a></p>
+    </div>
+  </section>
+
+  <section class="band" id="faq" aria-labelledby="faq-title">
+    <div class="wrap faq">
+      <h2 id="faq-title">Questions and answers</h2>
+      <div class="faq__list">
+        <details>
+          <summary>Is ProvenXP free?</summary>
+          <p>Free to play, with optional ads. You see an ad only if you tap to watch it, for extra coins or a bounty re-roll. Ads never change your XP, rank or proof.</p>
+        </details>
+        <details>
+          <summary>Do I need an account?</summary>
+          <p>There is no account to make. Your game is saved on your phone. Export a backup and restore it any time.</p>
+        </details>
+        <details>
+          <summary>How do I prove a quest?</summary>
+          <p>Run a focus timer for a study session, reading or a deep-work block, or check in at a place, like the gym, and stay for your workout. Your phone checks the proof. You can also tick a quest on trust.</p>
+        </details>
+        <details>
+          <summary>What is the difference between level and rank?</summary>
+          <p>Your level shows all your progress; your rank counts only what you proved. Proven effort earns more XP and fills your rank, and your rank never goes down.</p>
+        </details>
+        <details>
+          <summary>Does ProvenXP use my location?</summary>
+          <p>Location is read only when you tap to save a place or check in. The check is done on your phone and we never receive your places: they are kept on your phone and in the backups you or your phone make.</p>
+        </details>
+        <details>
+          <summary>What happens if I miss a day or take a break?</summary>
+          <p>Take time off for holidays and sick days, so a break does not wreck your streak. When you return after a break, you get a welcome-back bonus. In Hardcore mode a missed scheduled habit costs health, but your rank and proven XP are never touched.</p>
+        </details>
+        <details>
+          <summary>When can I get it?</summary>
+          <p>ProvenXP is an Android app. It is coming soon to Google Play.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="band closing" aria-labelledby="close-title">
+    <div class="wrap closing__row">
+      <div>
+        <h2 id="close-title">Start with one habit today.</h2>
+        <p class="lead">ProvenXP is the habit tracker game where showing up levels you up.</p>
+        <p class="pill"><span class="pill__dot" aria-hidden="true"></span>Coming soon to Google Play</p>
+      </div>
+      <img class="closing__art" src="/assets/img/isle/isle-day-s1.webp" width="756" height="650" alt="The first isle, with a sapling" loading="lazy" decoding="async">
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap site-footer__row">
+    <a class="brand" href="/" aria-label="ProvenXP home">
+      <img class="brand__icon" src="/assets/img/icon-192.png" width="192" height="192" alt="" loading="lazy" decoding="async">
+      <span class="brand__name">ProvenXP</span>
+    </a>
+    <ul class="site-footer__links">
+      <li><a href="https://ugrexat.github.io/provenxp-privacy/" rel="noopener">Privacy policy</a></li>
+      <!-- CONTACT-SLOT -->
+    </ul>
+    <p class="site-footer__note">The game's art was made with the help of AI tools.</p>
+  </div>
+</footer>
+</body>
+</html>

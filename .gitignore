@@ -17,3 +17,8 @@ Thumbs.db
 # Environment files
 .env
 .env.*
+
+# Agent tooling and design-skill state (local only, never published)
+.claude/
+.agents/
+.taste-skill/

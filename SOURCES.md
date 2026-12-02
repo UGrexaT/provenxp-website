@@ -1,0 +1,77 @@
+# Sources
+
+Where each text and picture on the site came from in the app's repository, so the site can be brought up
+to date when the app changes. Paths are in the app repo; "commit" is the last commit on `origin/main` that
+touched that path when it was read.
+
+**Read on 2026-12-02 from `origin/main` at `b4155f3`.**
+
+To check whether the site is stale: in the app repo run `git fetch`, then
+`git log --oneline b4155f3..origin/main -- <path>` for each path below. Any output means that source has
+changed since the site was built.
+
+## Text
+
+| On the site | Source in the app repo | Commit |
+| --- | --- | --- |
+| Almost every sentence on the home page: the headline, the introduction, "Free to play, with optional ads.", how it works, proof, habits, goals, modes, the world, progress, who it is for, the data lines, the closing line | `docs/free-release-paperwork.md`, section 4 ("The store listing for the free release"): the title, the short description and the full description | `65a8b90a` (2026-12-02) |
+| What may and may not be said (the phrases the site never uses) | `docs/store-listing.md`, "Claims check" and its "Never write" list; the "Claims to check" list under the description in `docs/free-release-paperwork.md` | `658d39be` (2026-12-01) |
+| The seven rank names, in order (Newcomer to Legend); the rank counts proven XP only and never goes down | `docs/game-mechanics.md`, "Levels and hero tiers", "Rank" | `65201656` (2026-12-01) |
+| The landmark at each rank (sapling, tent, house, windmill, lighthouse, castle, sky palace) | `docs/art-rights.md`, record AR-13 ("one per rank") | `65201656` (2026-12-01) |
+| "Choose your hero", the seven classes, "each as a man or a woman" | `docs/features.md`, "First launch (onboarding)", step 2 | `291d8a90` (2026-12-02) |
+| Modes can be switched any time in Settings | `docs/game-mechanics.md`, "Modes" | `65201656` (2026-12-01) |
+| The FAQ answers | Built only from the sentences of the full description above | as above |
+| "The game's art was made with the help of AI tools." (footer) | `docs/art-rights.md`, "Terms in force" (never present the art as human-made) | `65201656` (2026-12-01) |
+| Privacy policy address | `docs/store-listing.md`, "Contact and links" | `658d39be` (2026-12-01) |
+
+Written for the website and not taken from the app: navigation labels, picture descriptions (`alt` text),
+the "Page not found" page, and "Coming soon to Google Play" (the owner's wording, 2026-12-02).
+
+## Look
+
+| On the site | Source in the app repo | Commit |
+| --- | --- | --- |
+| Every colour, the spacing steps and the corner sizes in DESIGN.md | `src/ui/theme.ts` (`colors`, `SKY`, `HERO_SKY`, `NIGHT_COLORS`, `NIGHT_SKY`, `NIGHT_STAR_COLOR`, `glass`, `spacing`, `radius`, `MIN_TOUCH_TARGET`, `MAX_CONTENT_WIDTH`) | `74bc3508` (2026-11-23) |
+| Which fonts and weights | `src/ui/fonts.ts` (Quicksand for titles, headings and numbers; Nunito for body copy) | `c901c9c7` (2026-11-05) |
+
+## Fonts
+
+The files are the ones the app bundles, unchanged, from the npm packages named in the app's
+`package.json`. Both families are under the SIL Open Font License 1.1; each licence file sits beside the
+fonts.
+
+| File in `assets/fonts/` | Package and version | Path in the package |
+| --- | --- | --- |
+| `Quicksand_700Bold.ttf` | `@expo-google-fonts/quicksand` 0.4.1 | `700Bold/Quicksand_700Bold.ttf` |
+| `Nunito_600SemiBold.ttf` | `@expo-google-fonts/nunito` 0.4.2 | `600SemiBold/Nunito_600SemiBold.ttf` |
+| `Nunito_700Bold.ttf` | `@expo-google-fonts/nunito` 0.4.2 | `700Bold/Nunito_700Bold.ttf` |
+| `OFL-Quicksand.txt`, `OFL-Nunito.txt` | the same packages | `LICENSE_FONT` |
+
+Quicksand's licence reserves the font's name: a changed copy (for example one cut down to fewer characters)
+may not be called Quicksand. Compressing the unchanged file to WOFF2 is allowed.
+
+## Pictures
+
+Every picture below is a byte-for-byte copy of the app's file (checked against `origin/main` on
+2026-12-02), under the same file name. The art-rights log (`docs/art-rights.md`) was read first.
+
+| Files in `assets/img/` | Source folder in the app repo | Commit | What it is in the app |
+| --- | --- | --- | --- |
+| `isle/isle-day-s1.webp` to `isle-day-s7.webp`, `isle/isle-night-s7.webp` | `assets/world3d/pictures/` | `84d89d2d` (2026-12-01) | Still pictures of the home isle at each of the seven ranks, by day; the Legend isle at night |
+| `scenes/cloud-day-0.webp`, `cloud-day-1.webp`, `campaign-day-finish.webp`, `campaign-day-isle0.webp` | `assets/world3d/pictures/` | `84d89d2d` (2026-12-01) | The sky's clouds; isles of the campaign map |
+| `heroes/starter-*.webp` (14 files) | `assets/world3d/portraits/` | `7b533c55` (2026-11-28) | The portraits of onboarding's "Choose your hero" (art-rights record AR-12) |
+| `scenes/market-isle-day.webp` | `assets/world3d/market/` | `45b4cbe4` (2026-12-01) | The shop's isle (AR-14) |
+| `scenes/balloon-day.webp` | `assets/world3d/balloon/` | `65201656` (2026-12-01) | The courier balloon that offers the optional ad (AR-15) |
+| `scenes/focus-lantern-day-lit.webp` | `assets/world3d/focus/` | `ccc3f3e6` (2026-11-29) | The focus timer's lantern |
+| `badges/rank-*.webp` (7), `badges/achievement-*.webp` (15), `badges/template-*.webp` (3), `badges/title-t_proven.webp` | `assets/badges/` | `781dde8d` (2026-11-27) | Catalogue badges (AR-04). Only generic ones are used; the weekly-boss and animal-avatar badges are left out |
+
+Made from the app's files for the website:
+
+| File in `assets/img/` | Made from |
+| --- | --- |
+| `icon-512.png`, `icon-192.png`, `apple-touch-icon.png` (180 px), `favicon-48.png` | `assets/icon.png` (1024 px, commit `87e922b8`, 2026-11-04; AR-05), resized |
+| `share.jpg` (1200 x 630, the picture shown when the link is shared) | The page sky colours from `src/ui/theme.ts` (`SKY`), `isle-day-s7.webp`, the two cloud pictures, `assets/icon.png`, the name in Quicksand and the store's short description in Nunito |
+
+Not used, by the owner's decision: the store screenshots and feature graphic under `docs/` (old, being
+replaced), `docs/art-guide.md` (out of date), QA images, and any drawn art. No app screenshots until the
+new ones exist.
