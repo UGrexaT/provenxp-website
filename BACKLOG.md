@@ -12,14 +12,15 @@ This file is public: it holds no private notes.
   after the DNS records went in); then **Enforce HTTPS** is switched on in the repository's Pages settings.
   If it does not arrive within a day, saving the custom domain again in the Pages settings asks GitHub for
   it afresh.
-- **Home page:** `index.html` and `404.html` built, committed locally, waiting for the owner's first
-  review. Not pushed.
-- **Contact:** the footer has a place for a contact address; the owner has not chosen it yet.
+- **Home page:** `index.html` and `404.html` built and pushed to `main` on 2026-12-02 after the owner saw
+  the phone and desktop screenshots and said "push." The site is live.
+- **Contact:** the footer has a place for a contact address; the owner has not chosen it yet. The page was
+  published without it.
 
 ## Next
 
-1. Owner reviews the home page (phone and desktop screenshots), then says whether to push.
-2. Owner chooses the contact email for the footer.
+1. Owner's comments on the published page, if any.
+2. Owner chooses the contact email for the footer (it goes into both `index.html` and `404.html`).
 3. Switch on Enforce HTTPS once the certificate exists.
 4. **Polish pass with Impeccable** (<https://github.com/pbakaus/impeccable>) after the owner's first review
    (owner, 2026-12-02: "Later, not now"). Read its skill file and scripts before installing, install it for
@@ -76,6 +77,8 @@ Owner:
 - "This repo is public, including AGENTS.md and BACKLOG.md: no secrets, private notes, personal details or
   internal docs."
 - Polishing with Impeccable comes after the first review, not now.
+- After seeing the phone and desktop screenshots: "push." The first build was published the same day,
+  without a contact address in the footer (still to be chosen).
 
 Agent (to confirm at the first review):
 
