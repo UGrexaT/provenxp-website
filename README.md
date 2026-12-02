@@ -35,7 +35,7 @@ documents (added 2026-12-02):
 | AAAA | `@` | `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153` (four records) |
 | CNAME | `www` | `ugrexat.github.io` |
 
-Once GitHub has issued the certificate, tick **Enforce HTTPS** under the repository's Settings > Pages.
+**Enforce HTTPS** (the repository's Settings > Pages) is on since 2026-12-02. If a certificate is ever not issued after a DNS change, remove the custom domain there and set it again: that asks GitHub for a new one.
 
 Leave the email records alone (`resend._domainkey`, `send`, `rsend`, `_dmarc`): they send the app's emails through Resend.
 

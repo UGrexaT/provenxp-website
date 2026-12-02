@@ -8,10 +8,11 @@ This file is public: it holds no private notes.
 - **Domain:** the website DNS records for `provenxp.com` were added on Cloudflare on 2026-12-02 (four A,
   four AAAA, the `www` CNAME, all DNS only). The email records were not touched.
   `http://provenxp.com/app-ads.txt` loads.
-- **HTTPS:** waiting for GitHub to issue the certificate (not issued yet when last checked on 2026-12-02,
-  after the DNS records went in); then **Enforce HTTPS** is switched on in the repository's Pages settings.
-  If it does not arrive within a day, saving the custom domain again in the Pages settings asks GitHub for
-  it afresh.
+- **HTTPS:** on since 2026-12-02. GitHub had not issued the certificate hours after the DNS records went
+  in, so on the owner's word ("fix that HTTPS") the custom domain was removed and set again in the Pages
+  settings, which restarted it. The certificate covers `provenxp.com` and `www.provenxp.com` and runs to
+  2027-03-02 (GitHub renews it by itself). **Enforce HTTPS** is switched on. Saving the domain made GitHub
+  add two commits to `main` ("Delete CNAME", "Create CNAME"); the file is unchanged in the end.
 - **Home page:** the combined version (the third of three, see Next and Decisions) is the published page
   since 2026-12-02, on the owner's word ("Yes, publish it"). The first build, which was live earlier the
   same day, is kept as the branch `versions/first-build`, and the Taste Skill copy as
@@ -90,7 +91,7 @@ This file is public: it holds no private notes.
      - Not checked: a real phone, browsers other than Chrome, a screen reader.
    - **Published on 2026-12-02:** merged into `main` and pushed on the owner's word.
 2. Owner chooses the contact email for the footer (it goes into both `index.html` and `404.html`).
-3. Switch on Enforce HTTPS once the certificate exists.
+3. (Done on 2026-12-02: Enforce HTTPS is on, see Status.)
 4. **Polish pass with Impeccable** (<https://github.com/pbakaus/impeccable>) after the owner's first review
    (owner, 2026-12-02: "Later, not now"). Read its skill file and scripts before installing, install it for
    this project only, and keep DESIGN.md as the authority.
