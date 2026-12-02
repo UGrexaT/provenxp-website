@@ -52,6 +52,22 @@ This file is public: it holds no private notes.
      published page's look on the copy's structure. It is built on its own branch and is not published.
      The two earlier versions are kept as the local branches `versions/first-build` (the page as
      published) and `versions/taste-skill-copy`.
+   - **The combined version was built on 2026-12-02** (branch `versions/combined`, commit `e60001d`, not
+     pushed or merged). It keeps the app's colours and fonts, the isle that grows with the scroll and the
+     app's pictures unchanged (six more were copied from the app), and takes from the copy: one 12-column
+     grid, one section padding, larger headings, a picture for each step, the modes as a table, a large
+     rank statement with the seven rank badges, all fourteen heroes, and a "See how it works" button with
+     the "Coming soon to Google Play" pill on the first screen. The clouds no longer drift, body text is
+     in the ink colour, and the growth switches itself off on very short screens.
+   - Checked by hand at 1440 and 390 px: copy check 0 FAIL on both pages; pictures 899 KB (published:
+     744 KB); the phone page is 14.6 screens (published: about 15). Taste Skill's consistency checker
+     still reports 88 FAIL and 33 WARN (published: 108 and 29; the copy: 0 to 1). The faults for uneven
+     edges, column starts, spacing, contrast and the looping cloud are gone. What remains is mostly the
+     skill's rule that every section fills whole screens (28) and has a large picture (19), which this
+     version does not follow, plus the faults that come from the owner's decisions (the growing isle, no
+     store button).
+   - Not checked on any version: a real phone, other browsers, a keyboard walk-through, a screen reader.
+   - Waiting for the owner to choose which of the three goes forward.
 2. Owner chooses the contact email for the footer (it goes into both `index.html` and `404.html`).
 3. Switch on Enforce HTTPS once the certificate exists.
 4. **Polish pass with Impeccable** (<https://github.com/pbakaus/impeccable>) after the owner's first review
