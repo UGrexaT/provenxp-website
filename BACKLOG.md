@@ -108,6 +108,9 @@ This file is public: it holds no private notes.
    app's own notes say its counts ("More than 60 achievements and 20 titles") are recounted at release.
 10. Checks not done yet on the first build: a keyboard walk-through, a screen reader, an HTML validator, and
     a real iPhone (the first screen relies on `position: sticky` and `svh` units).
+11. Hero pictures to fix in the app, then copy again (and update SOURCES.md): the knight man reads as a
+    woman (owner, 2026-12-02), and the sky pirate man's right boot is wrong (owner, 2026-12-02; hidden on
+    the site by showing every hero from the boots up).
 
 ## Decisions
 
@@ -184,6 +187,13 @@ Owner:
   and set again in the Pages settings, GitHub issued the certificate, and Enforce HTTPS was switched on
   (see Status).
 - On pushing the notes about HTTPS (BACKLOG.md and README.md only): "Yes, push". Pushed on 2026-12-02.
+- On the published page: "knigh is female on both pictures". Checked on 2026-12-02: the page shows the
+  app's two knight portraits unchanged, the woman above and the man below (`starter-knight-woman.webp`,
+  `starter-knight-man.webp`, the same bytes as the app's at `7b533c55`). The cause is the man's picture
+  itself: he has the woman's build and nearly her face, and is the only one of the seven men without a
+  beard, so he reads as a woman. It comes from the app's own character (`knightMan`), so the app's
+  "Choose your hero" shows the same. Nothing was changed on the site: the fix belongs in the app (Next,
+  item 11). The owner has not yet said whether the site should do anything in the meantime.
 
 Agent (to confirm at the first review):
 
