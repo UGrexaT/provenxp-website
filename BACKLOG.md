@@ -180,6 +180,9 @@ Owner:
      stays that the art is never called hand-drawn or human-made.
 - After those changes and a check of the whole site: "Yes, publish it". The combined version was merged
   into `main` and pushed on 2026-12-02. It replaces the first build as the published page.
+- About HTTPS not working after the site was published: "fix that HTTPS". The custom domain was removed
+  and set again in the Pages settings, GitHub issued the certificate, and Enforce HTTPS was switched on
+  (see Status).
 
 Agent (to confirm at the first review):
 
