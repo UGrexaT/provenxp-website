@@ -65,12 +65,15 @@ Leave app screenshots out until the new ones exist.
 - **Follow the app's claims rules** (`docs/store-listing.md`, "Claims check"). Among them, never write:
   "No account needed", "ad-free", "No ads", "no tracking", "privacy-safe", "never personalised", "stays on
   your phone" about places, "nothing leaves your phone", "verified" (the word is "proven"), "cheat-proof",
-  "can't be faked", "fair", or "free" without the ads named ("Free to play, with optional ads.").
+  "can't be faked" or "fair". About "free": the app's own rule names the ads with it, but for this website
+  the owner decided on 2026-12-02 that it says "Free to play." and that the ads are described under "Your
+  data, plainly"; do not write "free" any other way.
   Keep the data lines in the description's own wording.
 - **The site itself has no analytics, cookies or tracking,** and makes no third-party requests: no CDN, no
   hosted fonts, no embeds. Everything is served from this repository.
-- **Art:** never describe it as hand-drawn or human-made (it was made with the help of AI tools; the footer
-  says so). Do not add a copyright claim over the art.
+- **Art:** never describe it as hand-drawn or human-made (it was made with the help of AI tools).
+  The site carries no line about how the art was made (owner, 2026-12-02). Do not add a copyright claim over
+  the art.
 - The privacy policy stays at <https://ugrexat.github.io/provenxp-privacy/> for now; link to it.
 
 ## Design rules

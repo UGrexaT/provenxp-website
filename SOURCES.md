@@ -14,18 +14,25 @@ changed since the site was built.
 
 | On the site | Source in the app repo | Commit |
 | --- | --- | --- |
-| Almost every sentence on the home page: the headline, the introduction, "Free to play, with optional ads.", how it works, proof, habits, goals, modes, the world, progress, who it is for, the data lines, the closing line | `docs/free-release-paperwork.md`, section 4 ("The store listing for the free release"): the title, the short description and the full description | `65a8b90a` (2026-12-02) |
+| Almost every sentence on the home page: the headline, the introduction, "Free to play." (the description says "Free to play, with optional ads."; the owner shortened it for the website on 2026-12-02, and the ads are described under "Your data, plainly"), how it works, proof, habits, goals, modes, the world, progress, who it is for, the data lines, the closing line | `docs/free-release-paperwork.md`, section 4 ("The store listing for the free release"): the title, the short description and the full description | `65a8b90a` (2026-12-02) |
 | What may and may not be said (the phrases the site never uses) | `docs/store-listing.md`, "Claims check" and its "Never write" list; the "Claims to check" list under the description in `docs/free-release-paperwork.md` | `658d39be` (2026-12-01) |
 | The seven rank names, in order (Newcomer to Legend); the rank counts proven XP only and never goes down | `docs/game-mechanics.md`, "Levels and hero tiers", "Rank" | `65201656` (2026-12-01) |
 | The landmark at each rank (sapling, tent, house, windmill, lighthouse, castle, sky palace) | `docs/art-rights.md`, record AR-13 ("one per rank") | `65201656` (2026-12-01) |
 | "Choose your hero", the seven classes, "each as a man or a woman" | `docs/features.md`, "First launch (onboarding)", step 2 | `291d8a90` (2026-12-02) |
 | Modes can be switched any time in Settings | `docs/game-mechanics.md`, "Modes" | `65201656` (2026-12-01) |
 | The FAQ answers | Built only from the sentences of the full description above | as above |
-| "The game's art was made with the help of AI tools." (footer) | `docs/art-rights.md`, "Terms in force" (never present the art as human-made) | `65201656` (2026-12-01) |
 | Privacy policy address | `docs/store-listing.md`, "Contact and links" | `658d39be` (2026-12-01) |
 
 Written for the website and not taken from the app: navigation labels, picture descriptions (`alt` text),
-the "Page not found" page, and "Coming soon to Google Play" (the owner's wording, 2026-12-02).
+the "Page not found" page, "Coming soon to Google Play" (the owner's wording, 2026-12-02), and "For everyone 13 and over." (the owner's wording of 2026-12-02, joined with the description's age line; the examples after it are the description's own sentence).
+
+Taken from the Taste Skill copy (branch `versions/taste-skill-copy`), whose rewordings were checked against
+the app's documents: "A habit tracker game for Android" (the line above the headline, from its headline),
+"See how it works" (the button), and the rewards heading "Rewards for showing up. Daily bounties and a weekly
+boss to beat." The modes table's rows (XP, levels and streaks; life stats; loot; rest days you can buy with
+coins; HP) restate the published mode sentences from the full description. Short card labels written for the
+site: "On trust", "Achievements and titles". The answers under "Questions and answers" about ads, the save and
+location point to "Your data, plainly" instead of repeating it in full.
 
 ## Look
 
@@ -59,6 +66,8 @@ Every picture below is a byte-for-byte copy of the app's file (checked against `
 | --- | --- | --- | --- |
 | `isle/isle-day-s1.webp` to `isle-day-s7.webp`, `isle/isle-night-s7.webp` | `assets/world3d/pictures/` | `84d89d2d` (2026-12-01) | Still pictures of the home isle at each of the seven ranks, by day; the Legend isle at night |
 | `scenes/cloud-day-0.webp`, `cloud-day-1.webp`, `campaign-day-finish.webp`, `campaign-day-isle0.webp` | `assets/world3d/pictures/` | `84d89d2d` (2026-12-01) | The sky's clouds; isles of the campaign map |
+| `scenes/campaign-day-isle1.webp`, `campaign-day-isle2.webp` | `assets/world3d/pictures/` | `7859c88c` (2026-11-19) | Isles of the campaign map. On the site: the campaign row (isle 1 beside isle 0 and the finish) and side quests (isle 2) |
+| `scenes/subject-day-flag.webp`, `subject-day-medal.webp`, `subject-day-cup.webp`, `subject-day-crystal.webp` | `assets/world3d/pictures/` | `98e1b9a5` (2026-11-18) | Isles with a flag, a medal, a trophy cup and a crystal. On the site: step 2 (flag), step 3 (medal), trophies (cup), skill trees (crystal) |
 | `heroes/starter-*.webp` (14 files) | `assets/world3d/portraits/` | `7b533c55` (2026-11-28) | The portraits of onboarding's "Choose your hero" (art-rights record AR-12) |
 | `scenes/market-isle-day.webp` | `assets/world3d/market/` | `45b4cbe4` (2026-12-01) | The shop's isle (AR-14) |
 | `scenes/balloon-day.webp` | `assets/world3d/balloon/` | `65201656` (2026-12-01) | The courier balloon that offers the optional ad (AR-15) |

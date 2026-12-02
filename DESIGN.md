@@ -15,6 +15,8 @@ file, this file wins.
 3. **Text sits on white or on the pale sky**, in plum ink. A bright colour is never small text.
 4. **Calm motion.** One scroll-driven moment (the isle grows). Everything else rests. Reduced motion shows
    the same content with no animation.
+5. **One idea per section, on one grid.** Each section says one thing with its own picture, on the same
+   padding and the same column lines as every other section (see "Layout").
 5. **Plain HTML and CSS, a little JavaScript.** No framework, no build step, no animation library, no
    third-party requests: fonts, pictures and scripts are all served from this repository.
 
@@ -56,8 +58,10 @@ Night (the app's night mode), for the one "sky turns to night" band: sky `#141A4
 
 Rules:
 
-- Body text is `--text` or `--text-muted` on `--surface`, `--surface-alt`, frosted glass or the page sky.
-  All of these pass 4.5:1 in the app's own tests.
+- Body text (paragraphs, list items, answers) is `--text`. `--text-muted` is for captions, labels, the line
+  above the headline and the quieter half of a two-tone heading; `--text-faint` for hints (no element uses it now that the footer has no
+  art line). All of
+  these pass 4.5:1 on `--surface`, `--surface-alt`, frosted glass and the page sky in the app's own tests.
 - White text only on a `*-strong` fill, on the top of the deep sky, or on the night band.
 - The `*-text` shades are for coloured words on light surfaces; the bright fills are for shapes only.
 - No new colours. If a need has no token, pick the closest role or leave the element uncoloured.
@@ -78,15 +82,20 @@ so set those weights explicitly and never italicise.
 
 Scale (fluid between a 360 px phone and a 1200 px desktop):
 
-| Step | Size | Line height | Use |
-| --- | --- | --- | --- |
-| Display | `clamp(2rem, 1.3rem + 3.2vw, 3.5rem)` | 1.1 | The h1 |
-| Title | `clamp(1.5rem, 1.2rem + 1.5vw, 2.25rem)` | 1.15 | Section headings (h2) |
-| Heading | `1.25rem` | 1.25 | Card headings (h3) |
-| Body | `1.0625rem` (17 px) | 1.55 | Paragraphs and lists |
-| Small | `0.9375rem` (15 px) | 1.45 | Captions, footer, labels |
+| Step | Token | Size | Line height | Use |
+| --- | --- | --- | --- | --- |
+| Statement | `--t-statement` | `clamp(2.5rem, 1.2rem + 6.2vw, 6rem)` (40 to 96 px) | 1.02 | The one statement heading ("The life RPG where your rank is real") |
+| Display | `--t-display` | `clamp(2rem, 1.3rem + 3.4vw, 4rem)` (32 to 64 px) | 1.08 | The h1 |
+| Title | `--t-title` | `clamp(1.75rem, 1.3rem + 2.2vw, 3rem)` (28 to 48 px) | 1.12 | Section headings (h2) |
+| Heading | `--t-heading` | `1.375rem` (22 px); 19 px in a card on a phone | 1.25 | Card headings (h3) |
+| Lead | `--t-lead` | `1.25rem` (20 px) | 1.45 | The line under a section heading, the hero's introduction from 960 px |
+| Body | `--t-body` | `1.0625rem` (17 px) | 1.55 | Paragraphs and lists |
+| Small | `--t-small` | `0.9375rem` (15 px) | 1.45 | Captions, footer, labels, rank names |
 
 Text lines stay under about 65 characters. Headings are sentence case, as in the app.
+
+**Two-tone heading:** a heading that states something, then continues in `--text-muted` in the same size
+(`<span class="quiet">`). Used at most twice on a page (now: "Prove what you did" and "Rewards for showing up").
 
 ## Space, radius, size
 
@@ -97,38 +106,101 @@ The app's steps, plus three larger web steps for section rhythm (multiples of th
 | `--s-xs`, `--s-sm`, `--s-md`, `--s-lg`, `--s-xl`, `--s-xxl` | 4, 8, 12, 16, 24, 32 px (the app's) |
 | `--s-3xl`, `--s-4xl`, `--s-5xl` | 48, 64, 96 px (web only) |
 | `--r-sm`, `--r-md`, `--r-lg`, `--r-pill` | 8, 12, 18, 999 px (the app's) |
-| `--wrap` | 1120 px page width, with a 20 px gutter on phones and 32 px from 768 px |
+| `--wrap` | 1232 px page width (so the side margins are about 100 px at 1440 px), with a 20 px gutter on phones and 32 px from 768 px |
+| `--gap` | The grid's column gap: 24 px |
+| `--pad` | Every section's top and bottom padding: 48 px, 64 px from 768 px, 96 px from 960 px |
+| `--head-gap` | From a heading block to the section's content: 32 px, 48 px from 768 px |
 | `--measure` | 640 px for a text column (the app's content width) |
 | Touch target | 44 px at least for anything tappable |
 
-Left and right content edges are equal at every width. Sections are separated by `--s-4xl` on phones and
-`--s-5xl` from 768 px.
+## Layout
+
+- **One section padding.** Every section has the same top and bottom padding, `--pad`: 48 px on phones,
+  64 px from 768 px, 96 px from 960 px. The night band uses it too. Sections change background (sky, frosted
+  sheet, white, night) but never their padding, so the space between any two sections is the same.
+- **One heading block.** A section starts with its h2 (and at most one Lead line) in a block at most 54rem
+  wide, followed by `--head-gap` (32 px on phones, 48 px from 768 px) before its content. In a two-column
+  section the heading sits at the top of the first column instead.
+- **One grid.** Content sits in `.wrap` (1232 px wide at most; 20 px gutters on phones, 32 px from 768 px), so
+  every section starts on the same left edge. From 960 px the grid has twelve columns with a 24 px gap
+  (`--gap`, the same gap rows of cards use at every width):
+  - a **split** (two-column section) puts its first part on columns 1 to 5 and its second on 7 to 12;
+  - a **row of two** equal cards lands on columns 1 to 6 and 7 to 12 (the same second line as a split);
+  - a **row of three** equal cards lands on columns 1, 5 and 9;
+  - the hero's text takes columns 1 to 6 and the growing isle 7 to 12.
+  So a second column always starts on column 7, and cards in one row share one height and one padding.
+- **Section height.** At 1440 x 900 a section is about one screen tall where its content allows. Heights are
+  never forced: no `min-height` to reach a screen, no large empty box.
+- **Phones.** Everything is one column. Lists of pictured things are compact rows (a small picture beside
+  the words) rather than full-width pictures; small pictures go two or four across. The phone page stays at
+  about 15 screens of 844 px, of which the pinned hero is 3.
+
+Left and right content edges are equal at every width.
 
 ## Components
 
 - **Sky.** The page background: the three-stop sky gradient over `--bg`, fixed in feel but painted once (no
   `background-attachment: fixed`). Clouds are the app's two cloud pictures, placed as decoration with
   `alt=""`, never over text.
-- **Header.** The app icon (rounded square), the wordmark "ProvenXP" in Quicksand 700, two or three anchor
-  links, and the status pill. A frosted glass bar; sticky is optional and must never cover a focused element.
-- **Status pill.** "Coming soon to Google Play": a frosted pill with a small mint dot. It is a status, not a
-  button: no link, no store badge, no hover state that suggests a click.
+- **Header.** The app icon (rounded square), the wordmark "ProvenXP" in Quicksand 700, two to four anchor
+  links (How it works and FAQ always; Modes and Heroes from 560 px). A frosted glass bar; sticky is optional
+  and must never cover a focused element. On the home page the status pill lives in the hero, not the
+  header; on the 404 page the header shows it from 1024 px.
+- **Status pill.** "Coming soon to Google Play": a frosted pill with a small mint dot, at least 36 px tall.
+  It is a status, not a button: no link, no store badge, no hover state that suggests a click.
 - **Primary button.** `--action-strong` fill, white Nunito 700 text, `--r-pill`, 48 px tall. Hover darkens
-  slightly, press moves 1 px. At most one per screen. Used for in-page moves only while there is no store link.
+  to `--action-text`, press moves 1 px. At most one per screen. Used for in-page moves only while there is no
+  store link: "See how it works" in the hero, "Go to the ProvenXP home page" on the 404 page.
+- **Hero.** A small line above the headline saying what it is ("A habit tracker game for Android", Small,
+  700, `--text-muted`), the h1, the introduction, "Free to play." (the owner shortened it on 2026-12-02; the ads are
+  described under "Your data, plainly"), then the button and the
+  status pill side by side (they wrap on narrow phones). The pill shows at every width.
 - **Text link.** `--level-text`, underlined, underline thickens on hover. Visible focus ring: 3 px
   `--level` outline with a 2 px offset on every focusable element.
-- **Card.** `--surface`, 1 px `--border`, `--r-lg`, padding `--s-xl`. No shadow by default; never a card
-  inside a card.
-- **Chip.** `--surface-alt` or a role's `*-soft` fill with the role's `*-text` ink, `--r-pill`, Small type.
-- **Badge picture.** An app badge (192 px source) shown at 56 to 96 px, `alt` naming it, never recoloured.
+- **Card.** `--surface`, 1 px `--border`, `--r-lg`, padding `--s-lg` on phones and `--s-xl` from 768 px. No
+  shadow by default; never a card inside a card. Cards in one row share one height.
+- **Tile.** A card with a picture, used for the three steps and the three ways to prove. On phones a compact
+  row: an 88 px picture box beside the heading and words. From 768 px the picture box (200 px tall, 230 px
+  from 1200 px) sits on top. The box is `--surface-alt` (gold `--proof-soft` for proof, mint
+  `--success-soft` for "on trust"); the picture is contained, never stretched. A step's heading starts with
+  its number in a 32 px `--level-soft` circle.
+- **Big tick.** For "tick it on trust", which has no app picture: a `--success-strong` circle with a white
+  tick drawn in CSS.
+- **Statement.** The one very large heading (Statement step, ink, at most 13 characters a line), followed
+  by the level and rank pair (lavender for level, gold for rank, as in the app) and the seven rank badges with
+  their names in gold ink, in order: four across on phones, seven from 768 px.
+- **Quest row.** A list row with the quest type's isle in a 64 px square (80 px from 768 px) beside one line;
+  rows divided by `--track` hairlines. Isles with empty sky above are cropped to their lower square with
+  `object-position`, never into the isle.
+- **Campaign row.** Three separate campaign isles placed side by side by CSS in a `--surface-alt` box, inside
+  a card. They are three files, not one assembled picture.
+- **Modes table.** A real `<table>` in a card: modes as columns, features as rows. "Yes" is a mint circle with
+  a tick, "No" a short lavender dash; the words stay in the markup for screen readers. Under it, the Chill
+  line and the Hardcore sentence.
+- **Hero pairs.** Each class is a pair of portraits (woman, man), each in a `.classes__frame`: a 3:5 box on
+  `--surface-alt` with a `--border` hairline and rounded corners that clips its picture. Portraits are shown
+  from the boots up (2026-12-02): the picture is enlarged to 124% of the frame's height, moved up 5.6% and
+  cut at the bottom, the same for all fourteen, and the sides are cropped by `object-fit: cover`. The files
+  stay the app's own, unchanged. The class name sits 8 px under the pair. Below 960 px the pair sits
+  side by side: two classes across on phones, three from 560 px, four from 768 px, rows starting on the left.
+  From 960 px all seven classes stand in one row, the woman above the man.
+- **Data and questions.** Both are splits: the heading (and, for data, the balloon and the privacy policy
+  link) on the left, the list on the right. "Your data, plainly" holds the data lines in full; the questions
+  that touch them answer in a line and link to it.
+- **Badge picture.** An app badge (192 px source) shown at 56 to 120 px, `alt` naming it, never recoloured.
 - **Isle stage.** The seven isle pictures stacked in one frame with the 756:650 ratio; one visible at a time,
   cross-faded. A caption names the rank and the landmark and shows the rank's badge. Seven dots show the
   position (`--track-on-sky` empty, `--level` filled, the current one larger).
-- **Step.** A numbered step: the number in Quicksand 700 inside a `--level-soft` circle, a heading and a line.
 - **Question.** A `<details>` with a `<summary>` at least 44 px tall, a plus that turns into a minus, the
   answer in Body type. Works without JavaScript.
-- **Footer.** Quiet: the wordmark, the privacy policy link, the contact, the art notice. Small type on the
-  sky's last stop or on `--surface`.
+- **Footer.** Quiet: the wordmark, the privacy policy link and the contact. No line about the art
+  (2026-12-02). Small type on `--surface` with a 1 px `--border` line on top, because the section above it,
+  "Your data, plainly", is also `--surface`.
+- **Section order (home page).** Hero, how it works, proof, rank, habits, goals, modes, heroes, world,
+  rewards, who it is for, questions and answers, the closing call, "Your data, plainly", footer. "Your data,
+  plainly" is the last section (owner, 2026-12-02); the questions that touch it link to `#data`.
+- **Who it is for.** The statement line "For everyone 13 and over." (the `.who__text` display line), then a
+  normal paragraph of examples, then the Lead line.
 
 ## Motion
 
@@ -136,20 +208,24 @@ Left and right content edges are equal at every width. Sections are separated by
   is `position: sticky`; scroll progress through it picks the stage and cross-fades neighbouring pictures in
   place. Plain JavaScript reading scroll position inside `requestAnimationFrame`; no library, no scroll
   hijacking, no snapping. The page scrolls at its normal speed.
-- **Clouds** may drift slowly with a CSS animation (60 s or longer per pass), as they do in the app.
+- **Clouds rest.** The two clouds beside the hero isle do not drift: a page that moves for ever with no way
+  to pause it is tiring (2026-12-02, the combined version).
 - **Hover and press** on buttons and links only: colour and a 1 px move, 150 ms.
-- **Reduced motion** (`prefers-reduced-motion: reduce`) and **no JavaScript:** nothing animates and nothing
-  is sticky; the first section is one screen with the Legend isle, and the seven stages are shown as a static
-  row of pictures with their rank names. No content is hidden in either case.
-- Never: fade-ins on scroll for ordinary content, parallax on text, carousels, auto-playing anything,
-  cursor effects.
+- **Reduced motion** (`prefers-reduced-motion: reduce`), **no JavaScript** and **short screens** (under 560 px
+  tall, or where the hero's words leave the pinned isle less than 180 px, as on a 320 x 640 phone): nothing
+  animates and nothing is sticky; the first section is one screen with the Legend isle, and the seven
+  stages are shown as a static row of pictures with their rank names. No content is hidden in either case.
+- Never: fade-ins on scroll for ordinary content (a short `IntersectionObserver` fade was allowed for the
+  combined version but is not used: it would hide content from full-page captures and from visitors whose
+  script fails), parallax on text, carousels, auto-playing anything, cursor effects.
 
 ## Pictures
 
 - Use only files under `assets/img/`, each listed in [SOURCES.md](SOURCES.md). They are byte-for-byte copies
   of the app's files, except the icon sizes and `share.jpg`, which are made from them.
 - Always set `width` and `height`. `loading="lazy"` and `decoding="async"` below the first screen.
-- Never stretch a picture above its source size, crop into a character, recolour, or add text on top.
+- Never stretch a picture above its source size, crop into a character, recolour, or add text on top. The one
+  exception is the hero portraits, shown from the boots up (see "Hero pairs").
 - No caption that explains or apologises for a picture. `alt` says what it shows; decoration gets `alt=""`.
 
 ## Accessibility
