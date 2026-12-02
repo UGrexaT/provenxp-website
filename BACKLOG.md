@@ -183,6 +183,7 @@ Owner:
 - About HTTPS not working after the site was published: "fix that HTTPS". The custom domain was removed
   and set again in the Pages settings, GitHub issued the certificate, and Enforce HTTPS was switched on
   (see Status).
+- On pushing the notes about HTTPS (BACKLOG.md and README.md only): "Yes, push". Pushed on 2026-12-02.
 
 Agent (to confirm at the first review):
 
