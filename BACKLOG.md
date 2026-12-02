@@ -35,7 +35,7 @@ This file is public: it holds no private notes.
 ## Next
 
 1. **A second copy of the site, built with Taste Skill fully used** (owner, 2026-12-02), on its own branch
-   (`taste-skill-copy`) and not published. The owner then compares the two and chooses. Until then the
+   (`claude/taste-skill-copy-a41832`) and not published. The owner then compares the two and chooses. Until then the
    published page stays as it is.
 2. Owner chooses the contact email for the footer (it goes into both `index.html` and `404.html`).
 3. Switch on Enforce HTTPS once the certificate exists.
@@ -98,7 +98,7 @@ Owner:
   without a contact address in the footer (still to be chosen).
 - Told that the first build used Taste Skill only in part: "I want another copy made with taste skill
   fully used, then I will compare both websites, for the other copy everything is good, just let it do
-  it's thing." So a second copy is built in its own session on the branch `taste-skill-copy`. For that
+  it's thing." So a second copy is built in its own session on the branch `claude/taste-skill-copy-a41832`. For that
   copy only, the design rules of AGENTS.md and DESIGN.md do not bind the skill: its own palette, fonts,
   layouts, effects, kit and finish gate are allowed. Nothing from that branch goes to `main` until the
   owner has compared the two and decided.
