@@ -34,8 +34,9 @@ This file is public: it holds no private notes.
 
 ## Next
 
-1. Owner's comments on the published page, if any. Open question for the owner (2026-12-02): bring the
-   layout in line with Taste Skill's rules now (see Status), or leave it for the Impeccable pass.
+1. **A second copy of the site, built with Taste Skill fully used** (owner, 2026-12-02), on its own branch
+   (`taste-skill-copy`) and not published. The owner then compares the two and chooses. Until then the
+   published page stays as it is.
 2. Owner chooses the contact email for the footer (it goes into both `index.html` and `404.html`).
 3. Switch on Enforce HTTPS once the certificate exists.
 4. **Polish pass with Impeccable** (<https://github.com/pbakaus/impeccable>) after the owner's first review
@@ -95,6 +96,12 @@ Owner:
 - Polishing with Impeccable comes after the first review, not now.
 - After seeing the phone and desktop screenshots: "push." The first build was published the same day,
   without a contact address in the footer (still to be chosen).
+- Told that the first build used Taste Skill only in part: "I want another copy made with taste skill
+  fully used, then I will compare both websites, for the other copy everything is good, just let it do
+  it's thing." So a second copy is built in its own session on the branch `taste-skill-copy`. For that
+  copy only, the design rules of AGENTS.md and DESIGN.md do not bind the skill: its own palette, fonts,
+  layouts, effects, kit and finish gate are allowed. Nothing from that branch goes to `main` until the
+  owner has compared the two and decided.
 
 Agent (to confirm at the first review):
 
@@ -113,3 +120,7 @@ Agent (to confirm at the first review):
   because several of its fixed rules contradict the owner's (it bans violet, wants stand-in photographs and
   its own kit files).
 - `robots.txt` and `sitemap.xml` were added. The preview server uses port 4321.
+- The second copy (Taste Skill fully used) still follows the content rules: facts only from the app, the
+  app's claims rules, "Coming soon to Google Play" with no store link, no invented reviews or numbers, and
+  only art that ships in the app for anything that shows the game. This is the agent's reading of
+  "everything is good": the owner lifted the design limits, not the facts.
