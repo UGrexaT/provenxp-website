@@ -131,7 +131,8 @@ This file is public: it holds no private notes.
     woman (owner, 2026-12-02), and the sky pirate man's right boot is wrong (owner, 2026-12-02; hidden on
     the site by showing every hero from the boots up).
 
-12. **Tell the search engines about the site** (owner's accounts needed). Google Search Console: add
+12. **Tell the search engines about the site** (owner, 2026-12-02: "add the site to Google Search Console";
+    started, waiting for the owner to sign in to Google and Cloudflare). Google Search Console: add
     `provenxp.com` as a *Domain* property, put the TXT record it gives on Cloudflare (add it; leave the email
     records alone), then submit `https://provenxp.com/sitemap.xml` and ask for the home page to be indexed.
     Then Bing Webmaster Tools, which can import the site from Search Console.
