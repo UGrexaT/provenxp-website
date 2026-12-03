@@ -17,7 +17,8 @@ This file is public: it holds no private notes.
   since 2026-12-02, on the owner's word ("Yes, publish it"). The first build, which was live earlier the
   same day, is kept as the branch `versions/first-build`, and the Taste Skill copy as
   `versions/taste-skill-copy`.
-- **Search engines (SEO run, 2026-12-02):** checked on the live site and fixed on `main` locally, not pushed yet.
+- **Search engines (SEO run, 2026-12-02):** checked on the live site, fixed, and published the same day on the
+  owner's word ("Yes, push").
   - Already right: one address (`http`, `www` and the GitHub address all redirect to
     <https://provenxp.com/>), canonical link, title and description, one h1, picture descriptions, share
     picture, a real 404 page, `robots.txt` and `sitemap.xml`.
@@ -212,7 +213,7 @@ Owner:
   and set again in the Pages settings, GitHub issued the certificate, and Enforce HTTPS was switched on
   (see Status).
 - "we should do SEO run on the website". Done the same day as a check and small fixes (see Status, "Search
-  engines"). No visible wording was changed.
+  engines"). No visible wording was changed. On publishing it: "Yes, push".
 - On pushing the notes about HTTPS (BACKLOG.md and README.md only): "Yes, push". Pushed on 2026-12-02.
 - On the published page: "knigh is female on both pictures". Checked on 2026-12-02: the page shows the
   app's two knight portraits unchanged, the woman above and the man below (`starter-knight-woman.webp`,
