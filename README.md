@@ -35,6 +35,7 @@ documents (added 2026-12-02):
 | A | `@` | `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` (four records) |
 | AAAA | `@` | `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153` (four records) |
 | CNAME | `www` | `ugrexat.github.io` |
+| TXT | `@` | `google-site-verification=...` (added 2026-12-03; proves to Google Search Console who owns the domain, so keep it) |
 
 **Enforce HTTPS** (the repository's Settings > Pages) is on since 2026-12-02. If a certificate is ever not issued after a DNS change, remove the custom domain there and set it again: that asks GitHub for a new one.
 
