@@ -1,4 +1,7 @@
+# The repository's own notes are served beside the site; keep them out of search results.
 User-agent: *
 Allow: /
+Disallow: /*.md$
+Disallow: /preview-server.mjs
 
 Sitemap: https://provenxp.com/sitemap.xml

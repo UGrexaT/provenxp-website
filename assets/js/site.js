@@ -1,13 +1,15 @@
 /* ProvenXP: the isle grows as you scroll through the hero.
    Loaded in <head> without defer so html.grow is set before the first paint (no layout shift).
-   Without this script, with reduced motion or on a short screen (one that leaves the pinned isle
-   less than 180 px), the hero is one screen showing the Legend isle and the seven ranks as a
-   static row (see styles.css). */
+   Without this script, with reduced motion, on a short screen (one that leaves the pinned isle
+   less than 180 px) or in a window over 2400 px tall, the hero is one screen showing the Legend
+   isle and the seven ranks as a static row (see styles.css). */
 (function () {
   'use strict';
   var root = document.documentElement;
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
-  var tall = window.matchMedia('(min-height: 560px)');
+  // The upper limit is for search crawlers: they open the page in a window thousands of pixels tall,
+  // where a hero three windows high would push the rest of the page out of view.
+  var tall = window.matchMedia('(min-height: 560px) and (max-height: 2400px)');
 
   function wanted() { return !reduce.matches && tall.matches; }
   root.classList.toggle('grow', wanted());

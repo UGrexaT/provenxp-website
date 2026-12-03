@@ -11,7 +11,8 @@ A dependency-free static site on GitHub Pages: plain HTML and CSS with a little 
 - `CNAME`: the custom domain, `provenxp.com`.
 - `app-ads.txt`: the AdMob seller line. AdMob reads it from the root of the domain given as the website in the app's
   Google Play contact details. Without it ad serving is limited, not switched off.
-- `robots.txt`, `sitemap.xml`: for search engines.
+- `robots.txt`, `sitemap.xml`: for search engines. `robots.txt` keeps this repository's notes (the `.md` files, which
+  GitHub Pages serves too) out of search results; `sitemap.xml` carries the date the home page last changed.
 - `.nojekyll`: GitHub Pages serves the files as they are (no Jekyll), so this README never becomes the home page.
 - `preview-server.mjs`: the local preview (`node preview-server.mjs`, then <http://localhost:4321/>).
 - [AGENTS.md](AGENTS.md): the rules for anyone, person or agent, who changes this site. [DESIGN.md](DESIGN.md): the

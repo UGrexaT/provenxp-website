@@ -20,6 +20,7 @@ changed since the site was built.
 | The landmark at each rank (sapling, tent, house, windmill, lighthouse, castle, sky palace) | `docs/art-rights.md`, record AR-13 ("one per rank") | `65201656` (2026-12-01) |
 | "Choose your hero", the seven classes, "each as a man or a woman" | `docs/features.md`, "First launch (onboarding)", step 2 | `291d8a90` (2026-12-02) |
 | Modes can be switched any time in Settings | `docs/game-mechanics.md`, "Modes" | `65201656` (2026-12-01) |
+| The site's name, other name and description for search engines (the `WebSite` data in the head of `index.html`) | `docs/free-release-paperwork.md`, section 4: the name, the store title and the short description | as above |
 | The FAQ answers | Built only from the sentences of the full description above | as above |
 | Privacy policy address | `docs/store-listing.md`, "Contact and links" | `658d39be` (2026-12-01) |
 

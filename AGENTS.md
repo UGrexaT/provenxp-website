@@ -124,4 +124,6 @@ records.
 
 - A change to the page updates SOURCES.md (if a text or picture changed) and DESIGN.md (if a token or
   component changed) in the same commit.
+- A change to what the home page says or shows also updates its `<lastmod>` date in `sitemap.xml`. A new page
+  gets its own title, description, canonical link and `sitemap.xml` entry.
 - Every owner decision goes into BACKLOG.md with its date, even when no file changes.

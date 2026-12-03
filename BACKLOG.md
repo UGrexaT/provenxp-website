@@ -17,6 +17,22 @@ This file is public: it holds no private notes.
   since 2026-12-02, on the owner's word ("Yes, publish it"). The first build, which was live earlier the
   same day, is kept as the branch `versions/first-build`, and the Taste Skill copy as
   `versions/taste-skill-copy`.
+- **Search engines (SEO run, 2026-12-02):** checked on the live site and fixed on `main` locally, not pushed yet.
+  - Already right: one address (`http`, `www` and the GitHub address all redirect to
+    <https://provenxp.com/>), canonical link, title and description, one h1, picture descriptions, share
+    picture, a real 404 page, `robots.txt` and `sitemap.xml`.
+  - Fixed: the growing first section was three windows high, so in the very tall window a search crawler uses
+    (tried at 412 x 12000) "How it works" began 36,480 px down and nothing but the isle was in view; it now
+    begins at 2,282 px and the whole page is in view. Ordinary phones and desktops look the same as before
+    (the first screens at 390 and 1440 px are identical to the published ones, pixel for pixel).
+  - Added: the site's name for Google (`WebSite` data), permission for large picture previews, the date of
+    the last change in `sitemap.xml`, and a `robots.txt` rule that keeps this repository's `.md` files out of
+    search results.
+  - Speed on the live site, in Chrome on this PC with a slowed connection and processor, 412 x 915: largest
+    picture after 2.3 s (Google's "good" limit is 2.5 s), no layout shift, 571 KB in all. Not measured on a
+    real phone.
+  - Left out on purpose: FAQ data (Google stopped showing FAQ results in May 2026) and app data (see Next,
+    item 6). The title and description stay as they are.
 - **Contact:** the footer has a place for a contact address; the owner has not chosen it yet. The page was
   published without it.
 - **Taste Skill on the first build (checked 2026-12-02, after publishing):** the page was written with the
@@ -98,9 +114,11 @@ This file is public: it holds no private notes.
 5. App screenshots: add them when the new ones exist (the old store screenshots and feature graphic are
    being replaced and must not be used).
 6. When the app is public on Google Play: replace "Coming soon to Google Play" with the store link and
-   badge, and add structured data for the app.
-7. Smaller font files. The fonts are served as the app's own TrueType files (about 340 KB for three). A
-   WOFF2 copy would be smaller; it needs a font tool that is not on the owner's machine. Quicksand's licence
+   badge, and add structured data for the app (not before: Google needs a price and a real rating or review
+   for it).
+7. Smaller font files. The fonts are served as the app's own TrueType files (about 340 KB for three, but
+   GitHub Pages compresses them: about 159 KB are downloaded). A WOFF2 copy would save roughly 25 KB more, so
+   this is low value; it needs a font tool that is not on the owner's machine. Quicksand's licence
    reserves its name, so under that name it may only be compressed, not cut down to fewer characters.
 8. Later pages, as the app needs them (see README.md). The privacy policy may move here from its GitHub
    address.
@@ -111,6 +129,13 @@ This file is public: it holds no private notes.
 11. Hero pictures to fix in the app, then copy again (and update SOURCES.md): the knight man reads as a
     woman (owner, 2026-12-02), and the sky pirate man's right boot is wrong (owner, 2026-12-02; hidden on
     the site by showing every hero from the boots up).
+
+12. **Tell the search engines about the site** (owner's accounts needed). Google Search Console: add
+    `provenxp.com` as a *Domain* property, put the TXT record it gives on Cloudflare (add it; leave the email
+    records alone), then submit `https://provenxp.com/sitemap.xml` and ask for the home page to be indexed.
+    Then Bing Webmaster Tools, which can import the site from Search Console.
+13. Links to the site from places the owner already has: the website field of this GitHub repository, the
+    privacy policy page (it does not link here today), and the Play listing's website field.
 
 ## Decisions
 
@@ -186,6 +211,8 @@ Owner:
 - About HTTPS not working after the site was published: "fix that HTTPS". The custom domain was removed
   and set again in the Pages settings, GitHub issued the certificate, and Enforce HTTPS was switched on
   (see Status).
+- "we should do SEO run on the website". Done the same day as a check and small fixes (see Status, "Search
+  engines"). No visible wording was changed.
 - On pushing the notes about HTTPS (BACKLOG.md and README.md only): "Yes, push". Pushed on 2026-12-02.
 - On the published page: "knigh is female on both pictures". Checked on 2026-12-02: the page shows the
   app's two knight portraits unchanged, the woman above and the man below (`starter-knight-woman.webp`,

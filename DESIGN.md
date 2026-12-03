@@ -215,6 +215,10 @@ Left and right content edges are equal at every width.
   tall, or where the hero's words leave the pinned isle less than 180 px, as on a 320 x 640 phone): nothing
   animates and nothing is sticky; the first section is one screen with the Legend isle, and the seven
   stages are shown as a static row of pictures with their rank names. No content is hidden in either case.
+- **Very tall windows** (over 2400 px) get the same still version, and the still first section is never made
+  taller than 1400 px by the window. This is for search crawlers, which open the page in a window thousands
+  of pixels tall: the growing hero is three windows high and would push the rest of the page out of their
+  view (2026-12-02). Any new section sized in `vh` or `svh` needs an upper limit for the same reason.
 - Never: fade-ins on scroll for ordinary content (a short `IntersectionObserver` fade was allowed for the
   combined version but is not used: it would hide content from full-page captures and from visitors whose
   script fails), parallax on text, carousels, auto-playing anything, cursor effects.
