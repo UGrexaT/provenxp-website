@@ -39,6 +39,12 @@ This file is public: it holds no private notes.
   touched. The sitemap was submitted and read (status "Success", 1 page). Google did not know the home page
   yet; indexing was requested, and Google's live test says "Page can be indexed" and draws the page correctly
   on a phone. To check later: whether the home page is indexed (URL inspection, or the Pages report).
+- **Bing Webmaster Tools:** set up on 2026-12-03, signed in with the ProvenXP Google account. Ownership is
+  proved by one CNAME record on Cloudflare (see README.md). The sitemap was read (status "Success", 1 page),
+  indexing of the home page was requested, and Bing's live test says "URL can be indexed by Bing". Its older
+  report ("not able to connect to the DNS") is from October 2024, before this site existed. Its one notice,
+  35 images without alt text, is not a fault: they have an empty `alt` on purpose, because the words beside
+  them say the same thing.
 - **Contact:** the footer has a place for a contact address; the owner has not chosen it yet. The page was
   published without it.
 - **Taste Skill on the first build (checked 2026-12-02, after publishing):** the page was written with the
@@ -136,8 +142,8 @@ This file is public: it holds no private notes.
     woman (owner, 2026-12-02), and the sky pirate man's right boot is wrong (owner, 2026-12-02; hidden on
     the site by showing every hero from the boots up).
 
-12. **Bing Webmaster Tools** (optional, not decided): it can import the site from Google Search Console, which
-    is done (see Status, "Google Search Console").
+12. (Done on 2026-12-03: Google Search Console and Bing Webmaster Tools, see Status.) Still to check: whether
+    the home page has been indexed by each.
 13. Links to the site from places the owner already has: the website field of this GitHub repository, the
     privacy policy page (it does not link here today), and the Play listing's website field.
 
@@ -220,6 +226,8 @@ Owner:
 - "add the site to Google Search Console", done in the owner's own Chrome ("use my browser") and under the
   ProvenXP Google account, which the owner chose. Google was not given access to Cloudflare: the TXT record
   was added by hand. Finished on 2026-12-03.
+- "can we do it with bing right now?" (2026-12-03). Asked how, the owner chose to sign in with the ProvenXP
+  Google account and prove ownership with a DNS record, not to let Bing import from Google Search Console.
 - On pushing the notes about HTTPS (BACKLOG.md and README.md only): "Yes, push". Pushed on 2026-12-02.
 - On the published page: "knigh is female on both pictures". Checked on 2026-12-02: the page shows the
   app's two knight portraits unchanged, the woman above and the man below (`starter-knight-woman.webp`,
