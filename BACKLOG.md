@@ -6,7 +6,7 @@ This file is public: it holds no private notes.
 ## Status (2026-12-04)
 
 - **Icon and social links (2026-12-04):** the app icon is now the gold crest with "XP" (app commit `44e77bd0`) in the
-  header, footer, favicon, touch icon and `share.jpg`. The footer links to YouTube, TikTok and Instagram.
+  header, footer, favicon, touch icon and `share.jpg`. The footer links to YouTube, TikTok and Instagram. A fourth link, to the Facebook Page, is committed on `claude/facebook-footer-link` and not published yet.
   Published on 2026-12-04 on the owner's word ("Yes, publish"), after phone and desktop screenshots. Checked
   on the local preview at 1440, 390 and 320 px; not on a real phone.
 
@@ -177,6 +177,11 @@ without "optional ads".
   agent had listed it as a fault by mistake.
 - Shown phone and desktop screenshots and the new share picture and asked "Shall I publish the website
   changes?", the owner: "Yes, publish". Published on 2026-12-04.
+- Later the same day a Facebook Page was made for the app. Asked "Shall I add the Facebook link to the
+  website's footer?", the owner: "Yes, add it". Added to both pages as a fifth plain text link. Checked on
+  the local preview at 1440, 390 and 320 px (on phones the link wraps to a second row); not on a real phone.
+  Committed on branch `claude/facebook-footer-link`, not published: publishing waits for the owner's word
+  after seeing screenshots.
 
 ### 2026-12-03: pre-registration on Google Play
 
