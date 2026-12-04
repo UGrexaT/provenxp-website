@@ -23,9 +23,14 @@ changed since the site was built.
 | The site's name, other name and description for search engines (the `WebSite` data in the head of `index.html`) | `docs/free-release-paperwork.md`, section 4: the name, the store title and the short description | as above |
 | The FAQ answers | Built only from the sentences of the full description above | as above |
 | Privacy policy address | `docs/store-listing.md`, "Contact and links" | `658d39be` (2026-12-01) |
+| Pre-registration is open and the app is not released yet (read on 2026-12-03 from `origin/main` at `f40fb1fc`) | `docs/backlog.md`, "Where the latest work is": "Pre-registration started by the owner" | `f40fb1fc` (2026-12-03) |
+| "to get a notification when it is" released (the FAQ answer "When can I get it?") | `docs/marketing-plan.md`, the pre-registration note taken from Play Console Help 9084187: people who pre-registered get a notification at launch | `a99252e7` (2026-12-03) |
+| The store address, <https://play.google.com/store/apps/details?id=com.provenxp.app> | The app's package name, `com.provenxp.app`; the page was opened on 2026-12-03 and shows the app | |
 
 Written for the website and not taken from the app: navigation labels, picture descriptions (`alt` text),
-the "Page not found" page, "Coming soon to Google Play" (the owner's wording, 2026-12-02), and "For everyone 13 and over." (the owner's wording of 2026-12-02, joined with the description's age line; the examples after it are the description's own sentence).
+the "Page not found" page, "Pre-register on Google Play" (the button and link, since 2026-12-03; Google's own word for it, and the
+app's release checklist, step 33, calls it the "Pre-register" link; before that "Coming soon to Google Play",
+the owner's wording of 2026-12-02), and "For everyone 13 and over." (the owner's wording of 2026-12-02, joined with the description's age line; the examples after it are the description's own sentence).
 
 Taken from the Taste Skill copy (branch `versions/taste-skill-copy`), whose rewordings were checked against
 the app's documents: "A habit tracker game for Android" (the line above the headline, from its headline),

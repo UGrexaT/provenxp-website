@@ -179,8 +179,10 @@ a:hover { text-decoration-thickness: 2px; color: var(--level-strong); }
 }
 .pill__dot { width: 8px; height: 8px; flex: none; border-radius: 50%; background: var(--success); box-shadow: 0 0 0 3px var(--success-soft); }
 .pill--header { display: none; }
+a.pill { text-decoration: none; transition: border-color 150ms var(--ease), color 150ms var(--ease); }
+a.pill:hover { color: var(--level-text); border-color: var(--level); }
 
-/* Primary button: one per screen, in-page moves only while there is no store link */
+/* Primary button: one per screen. On the home page it is the store link */
 .button {
   display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 var(--s-xl);
   border-radius: var(--r-pill); background: var(--action-strong); color: var(--on-fill);
@@ -189,6 +191,8 @@ a:hover { text-decoration-thickness: 2px; color: var(--level-strong); }
 }
 .button:hover { background: var(--action-text); color: var(--on-fill); }
 .button:active { transform: translateY(1px); }
+/* The second, quieter action beside a button: a text link with a full-size touch area */
+.more { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
 
 .eyebrow { font-size: var(--t-small); font-weight: 700; color: var(--text-muted); }
 

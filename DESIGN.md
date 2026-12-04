@@ -144,17 +144,21 @@ Left and right content edges are equal at every width.
   `alt=""`, never over text.
 - **Header.** The app icon (rounded square), the wordmark "ProvenXP" in Quicksand 700, two to four anchor
   links (How it works and FAQ always; Modes and Heroes from 560 px). A frosted glass bar; sticky is optional
-  and must never cover a focused element. On the home page the status pill lives in the hero, not the
-  header; on the 404 page the header shows it from 1024 px.
-- **Status pill.** "Coming soon to Google Play": a frosted pill with a small mint dot, at least 36 px tall.
-  It is a status, not a button: no link, no store badge, no hover state that suggests a click.
+  and must never cover a focused element. On the home page the store link is the hero's button, not in the
+  header; on the 404 page the header shows the store pill from 1024 px.
+- **Store pill.** "Pre-register on Google Play" in the 404 page's header (since 2026-12-03; before that the
+  status "Coming soon to Google Play"): a frosted pill with a small mint dot, at least 36 px tall. It links to
+  the store page; on hover its text turns `--level-text` and its border `--level`. No store badge.
 - **Primary button.** `--action-strong` fill, white Nunito 700 text, `--r-pill`, 48 px tall. Hover darkens
-  to `--action-text`, press moves 1 px. At most one per screen. Used for in-page moves only while there is no
-  store link: "See how it works" in the hero, "Go to the ProvenXP home page" on the 404 page.
+  to `--action-text`, press moves 1 px. At most one per screen. On the home page it is the store link,
+  "Pre-register on Google Play", in the hero and again in the closing section; on the 404 page it is "Go to
+  the ProvenXP home page".
+- **Second action.** A text link beside a primary button, Nunito 700, with a 44 px touch area: "See how it
+  works" in the hero.
 - **Hero.** A small line above the headline saying what it is ("A habit tracker game for Android", Small,
   700, `--text-muted`), the h1, the introduction, "Free to play." (the owner shortened it on 2026-12-02; the ads are
-  described under "Your data, plainly"), then the button and the
-  status pill side by side (they wrap on narrow phones). The pill shows at every width.
+  described under "Your data, plainly"), then the store button and the
+  "See how it works" link side by side (the link wraps under the button on phones).
 - **Text link.** `--level-text`, underlined, underline thickens on hover. Visible focus ring: 3 px
   `--level` outline with a 2 px offset on every focusable element.
 - **Card.** `--surface`, 1 px `--border`, `--r-lg`, padding `--s-lg` on phones and `--s-xl` from 768 px. No

@@ -3,8 +3,14 @@
 Status, the owner's decisions and what is next for the ProvenXP website. Newest first inside each section.
 This file is public: it holds no private notes.
 
-## Status (2026-12-02)
+## Status (2026-12-03)
 
+- **Google Play:** pre-registration is open (owner, 2026-12-03: "we now have store page with
+  pre-registration"). The store page is <https://play.google.com/store/apps/details?id=com.provenxp.app>. Both pages
+  now say "Pre-register on Google Play" with that link in place of "Coming soon to Google Play" (see
+  Decisions, 2026-12-03). Seen on 2026-12-03 in a desktop browser that was not signed in: the store page
+  loads and shows the app, but no "Pre-register" button. Not checked: the page on an Android phone, or signed
+  in.
 - **Domain:** the website DNS records for `provenxp.com` were added on Cloudflare on 2026-12-02 (four A,
   four AAAA, the `www` CNAME, all DNS only). The email records were not touched.
   `http://provenxp.com/app-ads.txt` loads.
@@ -125,9 +131,10 @@ This file is public: it holds no private notes.
    this project only, and keep DESIGN.md as the authority.
 5. App screenshots: add them when the new ones exist (the old store screenshots and feature graphic are
    being replaced and must not be used).
-6. When the app is public on Google Play: replace "Coming soon to Google Play" with the store link and
-   badge, and add structured data for the app (not before: Google needs a price and a real rating or review
-   for it).
+6. (Pre-registration: done on 2026-12-03, see Status.) When the app is released on Google Play: change
+   "Pre-register on Google Play" to the release wording, rewrite the FAQ answer "When can I get it?" and the
+   page description, decide on Google's badge picture, and add structured data for the app (not before:
+   Google needs a price and a real rating or review for it).
 7. Smaller font files. The fonts are served as the app's own TrueType files (about 340 KB for three, but
    GitHub Pages compresses them: about 159 KB are downloaded). A WOFF2 copy would save roughly 25 KB more, so
    this is low value; it needs a font tool that is not on the owner's machine. Quicksand's licence
@@ -151,6 +158,25 @@ This file is public: it holds no private notes.
 
 Owner's decisions, in the owner's words where quoted. "Agent" marks a choice an agent made that the owner
 has not confirmed yet.
+
+### 2026-12-03: pre-registration on Google Play
+
+Owner:
+
+- "we now have store page with pre-registration". The site now links to the store page and says
+  "Pre-register on Google Play". This ends the rule of 2026-12-02 ("say 'Coming soon to Google Play', with no
+  store link or badge"). AGENTS.md is changed to match.
+
+Agent (to confirm when the owner looks at the screenshots):
+
+- The store link is a button in the site's own style, not Google's badge picture. The badge would be a file
+  from Google with its own rules of use; the owner has not asked for it.
+- The hero's main button is now the store link; "See how it works" became a text link beside it. The closing
+  section has the same button. On the 404 page the header pill is now the link.
+- The FAQ answer "When can I get it?" reads: "ProvenXP is an Android app and is not released yet.
+  Pre-register on Google Play to get a notification when it is." The notification is what Google's help page
+  says, as the app's marketing plan records it (see SOURCES.md).
+- The page description for search engines ends "Pre-register on Google Play." No release date anywhere.
 
 ### 2026-12-02: the first build of the site
 

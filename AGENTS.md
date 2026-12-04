@@ -59,8 +59,10 @@ Leave app screenshots out until the new ones exist.
 
 - **Describe only the free release:** a free game with optional rewarded ads. No accounts, cloud save,
   boards, subscription, token store or AI quest builder.
-- **The app is not public on Google Play yet.** Say "Coming soon to Google Play". No store link, badge,
-  button or date until the owner says the listing is public.
+- **The app is not released yet; pre-registration is open on Google Play** (owner, 2026-12-03). The store
+  link is <https://play.google.com/store/apps/details?id=com.provenxp.app> and its words are "Pre-register on Google Play".
+  Do not write "Install", "Download" or "Get it on Google Play", and give no release date, until the owner
+  says the app is released. No Google Play badge picture for now (see BACKLOG.md).
 - **No invented reviews, ratings, quotes, press logos or player numbers.**
 - **Follow the app's claims rules** (`docs/store-listing.md`, "Claims check"). Among them, never write:
   "No account needed", "ad-free", "No ads", "no tracking", "privacy-safe", "never personalised", "stays on
