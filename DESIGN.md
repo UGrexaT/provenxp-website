@@ -197,7 +197,7 @@ Left and right content edges are equal at every width.
   position (`--track-on-sky` empty, `--level` filled, the current one larger).
 - **Question.** A `<details>` with a `<summary>` at least 44 px tall, a plus that turns into a minus, the
   answer in Body type. Works without JavaScript.
-- **Footer.** Quiet: the wordmark, the privacy policy link and the contact. No line about the art
+- **Footer.** Quiet: the wordmark, the privacy policy link, plain text links to the YouTube, TikTok and Instagram accounts (no icons), and the contact. No line about the art
   (2026-12-02). Small type on `--surface` with a 1 px `--border` line on top, because the section above it,
   "Your data, plainly", is also `--surface`.
 - **Section order (home page).** Hero, how it works, proof, rank, habits, goals, modes, heroes, world,

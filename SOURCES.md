@@ -22,6 +22,7 @@ changed since the site was built.
 | Modes can be switched any time in Settings | `docs/game-mechanics.md`, "Modes" | `65201656` (2026-12-01) |
 | The site's name, other name and description for search engines (the `WebSite` data in the head of `index.html`) | `docs/free-release-paperwork.md`, section 4: the name, the store title and the short description | as above |
 | The FAQ answers | Built only from the sentences of the full description above | as above |
+| The footer's three account addresses (YouTube `@provenxp`, TikTok `@provenxp`, Instagram `provenxpapp`; read on 2026-12-04 from `origin/main`) | `docs/social-accounts.md`, "The accounts" | `b5350e00` (2026-12-04) |
 | Privacy policy address | `docs/store-listing.md`, "Contact and links" | `658d39be` (2026-12-01) |
 | Pre-registration is open and the app is not released yet (read on 2026-12-03 from `origin/main` at `f40fb1fc`) | `docs/backlog.md`, "Where the latest work is": "Pre-registration started by the owner" | `f40fb1fc` (2026-12-03) |
 | "to get a notification when it is" released (the FAQ answer "When can I get it?") | `docs/marketing-plan.md`, the pre-registration note taken from Play Console Help 9084187: people who pre-registered get a notification at launch | `a99252e7` (2026-12-03) |

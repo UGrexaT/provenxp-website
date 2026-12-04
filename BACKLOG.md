@@ -3,7 +3,12 @@
 Status, the owner's decisions and what is next for the ProvenXP website. Newest first inside each section.
 This file is public: it holds no private notes.
 
-## Status (2026-12-03)
+## Status (2026-12-04)
+
+- **Icon and social links (2026-12-04):** the app icon is now the gold crest with "XP" (app commit `44e77bd0`) in the
+  header, footer, favicon, touch icon and `share.jpg`. The footer links to YouTube, TikTok and Instagram.
+  Committed on branch `claude/gold-icon-social-links`, not published: publishing waits for the owner's word
+  after seeing screenshots.
 
 - **Google Play:** pre-registration is open (owner, 2026-12-03: "we now have store page with
   pre-registration"). The store page is <https://play.google.com/store/apps/details?id=com.provenxp.app>. Both pages
@@ -159,6 +164,19 @@ This file is public: it holds no private notes.
 
 Owner's decisions, in the owner's words where quoted. "Agent" marks a choice an agent made that the owner
 has not confirmed yet.
+
+### 2026-12-04: new icon and social links
+
+Owner, asked "Shall I fix YouTube's description and the website's three points next?": "Yes, fix both". The
+three points named were the old icon in the header, no links to the social accounts, and "Free to play."
+without "optional ads".
+
+- Done: the new icon everywhere, including the share picture; footer links to YouTube, TikTok and Instagram
+  (plain text, both pages).
+- Not changed: "Free to play." The owner decided on 2026-12-02 that the website says it (see AGENTS.md); the
+  agent had listed it as a fault by mistake.
+- Committed on branch `claude/gold-icon-social-links`, not published. Publishing waits for the owner's word
+  after seeing screenshots.
 
 ### 2026-12-03: pre-registration on Google Play
 
