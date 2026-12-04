@@ -406,7 +406,7 @@ a.pill:hover { color: var(--level-text); border-color: var(--level); }
 /* Footer */
 .site-footer { background: var(--surface); border-top: 1px solid var(--border); padding-block: var(--s-xxl); font-size: var(--t-small); }
 .site-footer__row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-sm) var(--s-xl); }
-.site-footer__links { display: flex; flex-wrap: wrap; gap: var(--s-xl); }
+.site-footer__links { display: flex; flex-wrap: wrap; gap: 0 var(--s-xl); }
 
 /* 404 */
 .lost { min-height: 100vh; min-height: 100svh; display: flex; align-items: center; padding: calc(var(--header-h) + var(--s-xxl)) 0 var(--pad); }
