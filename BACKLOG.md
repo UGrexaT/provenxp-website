@@ -9,8 +9,9 @@ This file is public: it holds no private notes.
   pre-registration"). The store page is <https://play.google.com/store/apps/details?id=com.provenxp.app>. Both pages
   now say "Pre-register on Google Play" with that link in place of "Coming soon to Google Play" (see
   Decisions, 2026-12-03). Seen on 2026-12-03 in a desktop browser that was not signed in: the store page
-  loads and shows the app, but no "Pre-register" button. Not checked: the page on an Android phone, or signed
-  in.
+  loads and shows the app, but no "Pre-register" button. The agent did not check the page on an Android
+  phone, or signed in. Asked "Does the Pre-register button show for you on your phone, and shall I push?",
+  the owner: "Yes, push". Published on 2026-12-03.
 - **Domain:** the website DNS records for `provenxp.com` were added on Cloudflare on 2026-12-02 (four A,
   four AAAA, the `www` CNAME, all DNS only). The email records were not touched.
   `http://provenxp.com/app-ads.txt` loads.
@@ -166,6 +167,10 @@ Owner:
 - "we now have store page with pre-registration". The site now links to the store page and says
   "Pre-register on Google Play". This ends the rule of 2026-12-02 ("say 'Coming soon to Google Play', with no
   store link or badge"). AGENTS.md is changed to match.
+- After seeing the phone and desktop screenshots, and asked "Does the Pre-register button show for you on
+  your phone, and shall I push?": "Yes, push". Pushed on 2026-12-03, together with three earlier commits of
+  notes (Search Console and Bing). The agent's choices below were in the message the owner answered; the
+  owner did not speak about them one by one.
 
 Agent (to confirm when the owner looks at the screenshots):
 
