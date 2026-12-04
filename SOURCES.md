@@ -84,8 +84,8 @@ Made from the app's files for the website:
 
 | File in `assets/img/` | Made from |
 | --- | --- |
-| `icon-512.png`, `icon-192.png`, `apple-touch-icon.png` (180 px), `favicon-48.png` | `assets/icon.png` (1024 px, commit `87e922b8`, 2026-11-04; AR-05), resized |
-| `share.jpg` (1200 x 630, the picture shown when the link is shared) | The page sky colours from `src/ui/theme.ts` (`SKY`), `isle-day-s7.webp`, the two cloud pictures, `assets/icon.png`, the name in Quicksand and the store's short description in Nunito |
+| `icon-512.png`, `icon-192.png`, `apple-touch-icon.png` (180 px), `favicon-48.png` | `assets/icon.png` (1024 px, commit `44e77bd0`, 2026-12-03: the gold crest with "XP"; AR-05), resized. Replaced the earlier purple shield with a tick (commit `87e922b8`) on 2026-12-04 |
+| `share.jpg` (1200 x 630, the picture shown when the link is shared) | The page sky colours from `src/ui/theme.ts` (`SKY`), `isle-day-s7.webp`, the two cloud pictures, `assets/icon.png`, the name in Quicksand and the store's short description in Nunito. On 2026-12-04 only the icon in it was replaced (the new crest, same place, size and rounded corners); nothing else in the picture changed |
 
 Not used, by the owner's decision: the store screenshots and feature graphic under `docs/` (old, being
 replaced), `docs/art-guide.md` (out of date), QA images, and any drawn art. No app screenshots until the
