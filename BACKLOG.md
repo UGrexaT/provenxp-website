@@ -159,11 +159,36 @@ This file is public: it holds no private notes.
     the home page has been indexed by each.
 13. Links to the site from places the owner already has: the website field of this GitHub repository, the
     privacy policy page (it does not link here today), and the Play listing's website field.
+14. **Help AI tools find and recommend the app** (owner, 2026-12-06: "do all of them", see Decisions). Six
+    website changes: (1) link the site to its social accounts in the page's structured data; (2) more
+    questions and answers, worded the way people ask AI tools; (3) structured data for the app, before the
+    release; (4) a page for each main feature; (5) a fact sheet page for writers; (6) a comparison page.
+    Still open: the contact email for the fact sheet (item 2 above), and whether the comparison page names
+    other apps.
 
 ## Decisions
 
 Owner's decisions, in the owner's words where quoted. "Agent" marks a choice an agent made that the owner
 has not confirmed yet.
+
+### 2026-12-06: helping AI tools find and recommend the app
+
+Owner: "can we somehow make ai agents like chatgpt, gemini ETC start recommending our app?", then "offer
+things to do, only for website". Offered six website changes, the owner answered "do all of them, write a
+prompt". The agent wrote a prompt for a new session; nothing is built yet.
+
+- The six changes are listed in Next, item 14.
+- Change 3 reverses the choice of the SEO run (2026-12-02) to leave structured data for the app until the
+  release. Told that Google shows its app result only once there is a rating, so it would show nothing extra
+  yet, the owner chose to add it now.
+- Checked on 2026-12-06: the live site lets in the crawlers of ChatGPT, Perplexity, Claude and Google's AI
+  tools (each got the page). `robots.txt` blocks none of them, and Cloudflare is DNS only, so its bot
+  settings do not apply.
+- Agent: no `llms.txt` and no IndexNow for now (offered as things to skip; the owner did not speak about
+  them).
+- Still open: whether the comparison page names other apps (the agent also offered a safer version that
+  compares with plain habit trackers and names none), and the contact email for the fact sheet page (Next,
+  item 2).
 
 ### 2026-12-04: new icon and social links
 
