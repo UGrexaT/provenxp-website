@@ -3,7 +3,35 @@
 Status, the owner's decisions and what is next for the ProvenXP website. Newest first inside each section.
 This file is public: it holds no private notes.
 
-## Status (2026-12-04)
+## Status (2026-12-06)
+
+- **Help AI tools find the app (Next, item 14), built on 2026-12-06 on the branch `ai-visibility`, not published.**
+  - The home page's structured data is one graph: the `WebSite`, an `Organization` named ProvenXP (the icon as logo, the
+    contact address, the four social accounts as `sameAs`) and a `MobileApplication` (Android, category "Productivity",
+    the store address, an offer at price 0, published by the `Organization`, the icon, the page's description; no rating,
+    reviews, download count or release date). schema.org's validator: 0 errors, 0 warnings. Google is expected to call the
+    app item not eligible (no rating) and may also flag the category, which is not on its list (see Decisions).
+  - Six new questions on the home page, worded as people ask AI tools (proof, a life RPG, studying, the gym, time off, not
+    overwhelming), each linking to a new page. No FAQ structured data.
+  - Eight new pages, each a folder with its own title, description, canonical link, share tags, a `WebPage` item linked to
+    the home page's items, and a `sitemap.xml` entry: `/proof/`, `/quests/`, `/streaks/`, `/modes/`, `/world/`,
+    `/rewards/`, `/compare/` (names no other app) and `/press/` (the fact sheet, no download links yet). Home page sections
+    link to them, and every page's footer now has the contact address and a row of links to all the pages.
+  - The words were written by the main session from the app repo (`origin/main` at `3f388363`, see SOURCES.md) and the
+    pages were built from them by a Sonnet helper; every visible text was compared by script with the written copy.
+  - Checked on the local preview on 2026-12-06: every page at 390 and 1440 px (full-page screenshots in headless Chrome)
+    and at 320 px (no sideways scroll on any page); the home page with reduced motion on and off; tags balanced, no
+    duplicate ids, one h1, no skipped heading levels, every link, anchor and picture resolves, every picture has its size
+    and a description; no request leaves the site, no console errors; a missing page still shows `404.html`; none of the
+    never-write phrases; schema.org's validator on the home page's graph and on the `WebPage` and `AboutPage` items: 0
+    errors, 0 warnings. Fixed after the first look: the page picture on phones was a screen tall (now at most 240 px), two
+    sections shared one background on four pages, and "to-dos" broke at its hyphen in a heading.
+  - Not checked: a real phone, other browsers, a screen reader, Google's Rich Results Test (it needs the live page).
+  - Left out on purpose: `site.js` on the new pages (they have no growing isle; the 404 page has none either). The script
+    itself returns early when a page has no isle (`if (!hero) return;`).
+  - Found, not changed: the app's description now says location is read "when you tap to save a place, check in or check
+    out" (app commit `f64d2d7e`); the home page's data line and its location answer still say "save a place or check in".
+    The new `/proof/` page uses the newer line.
 
 - **Icon and social links (2026-12-04):** the app icon is now the gold crest with "XP" (app commit `44e77bd0`) in the
   header, footer, favicon, touch icon and `share.jpg`. The footer links to YouTube, TikTok and Instagram. A fourth link, to the Facebook Page, was published later the same day.
@@ -140,8 +168,10 @@ This file is public: it holds no private notes.
    being replaced and must not be used).
 6. (Pre-registration: done on 2026-12-03, see Status.) When the app is released on Google Play: change
    "Pre-register on Google Play" to the release wording, rewrite the FAQ answer "When can I get it?" and the
-   page description, decide on Google's badge picture, and add structured data for the app (not before:
-   Google needs a price and a real rating or review for it).
+   page description, decide on Google's badge picture, and bring the app's structured data up to date (added
+   before the release on 2026-12-06, see item 14): its description, perhaps one of Google's app types in place
+   of "Productivity", and a rating only once a real one exists on Google Play. The fact sheet's "Status" row and
+   the new pages' closing button change with the rest.
 7. Smaller font files. The fonts are served as the app's own TrueType files (about 340 KB for three, but
    GitHub Pages compresses them: about 159 KB are downloaded). A WOFF2 copy would save roughly 25 KB more, so
    this is low value; it needs a font tool that is not on the owner's machine. Quicksand's licence

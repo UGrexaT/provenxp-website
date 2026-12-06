@@ -13,6 +13,7 @@ should not read.
 | File | What it is |
 | --- | --- |
 | `index.html`, `404.html` | The home page and the not-found page |
+| `proof/`, `quests/`, `streaks/`, `modes/`, `world/`, `rewards/`, `compare/`, `press/` | One page each (`index.html`), added 2026-12-06: the feature pages, the comparison and the fact sheet. The list is in README.md |
 | `assets/css/styles.css`, `assets/js/site.js` | The one stylesheet and the one script |
 | `assets/fonts/`, `assets/img/` | The app's fonts and art, copied from the app (see SOURCES.md) |
 | `app-ads.txt`, `CNAME`, `.nojekyll` | AdMob's seller file, the custom domain, and "serve files as they are" |

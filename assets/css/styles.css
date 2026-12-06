@@ -142,6 +142,7 @@ a:hover { text-decoration-thickness: 2px; color: var(--level-strong); }
 .wrap { width: min(100% - 2 * var(--gut), var(--wrap)); margin-inline: auto; }
 .lead { font-size: var(--t-lead); line-height: 1.45; max-width: var(--measure); }
 .quiet { color: var(--text-muted); }
+.nowrap { white-space: nowrap; }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
 
 .skip {
@@ -407,6 +408,14 @@ a.pill:hover { color: var(--level-text); border-color: var(--level); }
 .site-footer { background: var(--surface); border-top: 1px solid var(--border); padding-block: var(--s-xxl); font-size: var(--t-small); }
 .site-footer__row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-sm) var(--s-xl); }
 .site-footer__links { display: flex; flex-wrap: wrap; gap: 0 var(--s-xl); }
+/* The second footer row: every page of the site, so each page links to all the others */
+.site-footer__pages ul { display: flex; flex-wrap: wrap; gap: 0 var(--s-xl); margin-top: var(--s-lg); padding-top: var(--s-sm); border-top: 1px solid var(--track); }
+.site-footer__pages a { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* A text link at the end of a home page section to the page that goes deeper */
+.seemore { margin-top: var(--s-xl); }
+.seemore a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+.night .seemore a { color: var(--night-ink); }
 
 /* 404 */
 .lost { min-height: 100vh; min-height: 100svh; display: flex; align-items: center; padding: calc(var(--header-h) + var(--s-xxl)) 0 var(--pad); }
@@ -414,6 +423,53 @@ a.pill:hover { color: var(--level-text); border-color: var(--level); }
 .lost__text h1 { margin: 0; }
 .lost__scene { position: relative; }
 .lost__isle { position: relative; z-index: 1; width: min(100%, 420px); margin-inline: auto; }
+
+/* Inner pages (/proof/, /quests/, /streaks/, /modes/, /world/, /rewards/, /compare/, /press/) */
+.page-hero { padding: calc(var(--header-h) + var(--s-xxl)) 0 var(--pad); }
+.page-hero__text { display: grid; gap: var(--s-md); justify-items: start; }
+.page-hero__text .eyebrow { margin-bottom: calc(-1 * var(--s-xs)); }
+.page-hero__art img { width: auto; max-width: min(100%, 420px); max-height: 240px; margin-inline: auto; }
+.page-hero__art--icon img { width: 200px; max-width: 100%; border-radius: 28%; }
+/* A stack of paragraphs, lists and links with even spacing */
+.flow > * + * { margin-top: var(--s-md); }
+.flow > h2 + * { margin-top: var(--s-lg); }
+.flow p { max-width: var(--measure); }
+.flow > .seemore { margin-top: var(--s-sm); }
+.flow > .rankrow { margin-top: var(--s-xl); }
+.flow--after, .after { margin-top: var(--s-xl); }
+.after { max-width: var(--measure); }
+/* A table with words in its cells; the home page's yes/no table is .modes__table */
+.ctable-card { max-width: 54rem; }
+.ctable-card--narrow { max-width: 26rem; }
+.modes--wide { max-width: 54rem; }
+.ctable { width: 100%; table-layout: fixed; }
+.ctable th, .ctable td { padding: 10px 6px; border-bottom: 1px solid var(--track); text-align: left; vertical-align: top; font-size: var(--t-small); line-height: 1.4; overflow-wrap: break-word; }
+.ctable th:first-child, .ctable td:first-child { padding-left: 0; }
+.ctable th:last-child, .ctable td:last-child { padding-right: 0; }
+.ctable thead th { font: 700 var(--t-small)/1.2 var(--f-head); vertical-align: bottom; }
+.ctable tbody th { width: 38%; font-weight: 700; }
+.ctable--2 tbody th { width: 34%; }
+.ctable tbody tr:last-child > * { border-bottom: 0; }
+/* A fact sheet: terms and values */
+.factlist { margin: 0; }
+.factlist > div { display: grid; gap: var(--s-xs); padding-block: var(--s-md); border-bottom: 1px solid var(--track); }
+.factlist > div:first-child { padding-top: 0; }
+.factlist > div:last-child { padding-bottom: 0; border-bottom: 0; }
+.factlist dt { font: 700 var(--t-small)/1.3 var(--f-head); color: var(--text-muted); }
+.factlist dd { margin: 0; overflow-wrap: break-word; }
+.factlist a { display: inline-block; padding-block: 10px; font-weight: 700; }
+/* A card with words only */
+.textcard { display: grid; gap: var(--s-sm); align-content: start; }
+.textcard h3 { font-size: 1.1875rem; }
+.badge-row--card { margin-top: var(--s-lg); }
+/* Quest rows with a heading */
+.quests--page li { align-items: start; padding-block: var(--s-md); }
+.quests__text { display: grid; gap: var(--s-xs); max-width: var(--measure); }
+.quests h3 { font-size: 1.1875rem; }
+.quests .seemore { margin-top: 0; }
+/* A picture under a section heading in a split */
+.split__pic { width: auto; max-width: min(100%, 260px); }
+.ranks--page { padding-bottom: 0; }
 
 /* Breakpoints */
 @media (min-width: 400px) {
@@ -459,9 +515,15 @@ a.pill:hover { color: var(--level-text); border-color: var(--level); }
   .quests img { width: 80px; height: 80px; }
   .progress img { width: 72px; height: 72px; }
   .faq summary { font-size: 1.125rem; min-height: 56px; }
+  .ctable th, .ctable td { padding: 12px 12px; font-size: var(--t-body); }
+  .ctable thead th { font-size: var(--t-body); }
+  .textcard h3, .quests h3 { font-size: var(--t-heading); }
+  .factlist > div { grid-template-columns: 11rem minmax(0, 1fr); gap: var(--gap); }
+  .quests--page li { padding-block: var(--s-lg); }
 }
 
 @media (min-width: 960px) {
+  .page-hero__art img { max-height: none; }
   :root { --pad: var(--s-5xl); }
   .split { grid-template-columns: repeat(12, minmax(0, 1fr)); row-gap: 0; }
   .split__a { grid-column: 1 / span 5; }

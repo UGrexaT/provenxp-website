@@ -197,12 +197,39 @@ Left and right content edges are equal at every width.
   position (`--track-on-sky` empty, `--level` filled, the current one larger).
 - **Question.** A `<details>` with a `<summary>` at least 44 px tall, a plus that turns into a minus, the
   answer in Body type. Works without JavaScript.
-- **Footer.** Quiet: the wordmark, the privacy policy link, plain text links to the YouTube, TikTok, Instagram and Facebook accounts (no icons), and the contact. No line about the art
+- **Footer.** Quiet: the wordmark, the privacy policy link, plain text links to the YouTube, TikTok, Instagram and Facebook accounts (no icons), and the contact address
+  (`provenxp@gmail.com`, a `mailto:` link, since 2026-12-06). No line about the art
   (2026-12-02). Small type on `--surface` with a 1 px `--border` line on top, because the section above it,
-  "Your data, plainly", is also `--surface`.
+  "Your data, plainly", is also `--surface`. A second row (`.site-footer__pages`, a `nav` labelled "More about ProvenXP",
+  since 2026-12-06) links to every page of the site, under a `--track` hairline, in Nunito 600 so it stays quieter than the
+  first row. Every page has the same footer.
+- **"See more" link** (`.seemore`, 2026-12-06). A Nunito 700 text link with a 44 px touch area at the end of a home page
+  section, to the page that goes deeper ("How proof works", "All the quest types"). At most one per section. On the night
+  band it is in the night ink.
 - **Section order (home page).** Hero, how it works, proof, rank, habits, goals, modes, heroes, world,
   rewards, who it is for, questions and answers, the closing call, "Your data, plainly", footer. "Your data,
   plainly" is the last section (owner, 2026-12-02); the questions that touch it link to `#data`.
+- **Inner pages** (2026-12-06: `/proof/`, `/quests/`, `/streaks/`, `/modes/`, `/world/`, `/rewards/`, `/compare/`,
+  `/press/`). Each answers one question and goes deeper than its home page section. The same header as the 404 page (nav
+  links to `/#how`, `/#modes`, `/#heroes`, `/#faq`, the store pill from 1024 px) and the same footer as the home page. No
+  script. Then, in order:
+  - **Page hero** (`.page-hero`): a split with the line above the headline, the h1 and a Lead line on the left, one app
+    picture on the right. The picture is at most 240 px tall on phones and 420 px wide from 960 px, never larger than its
+    file. Top padding clears the header, bottom padding is `--pad`. It sits on the page sky.
+  - Sections alternating sheet and plain sky, built from the home page's parts: the heading block, splits, rows of two or
+    three cards, tiles, `.ticks` lists, quest rows, badge rows, the rank row, hero pairs, the rank isles (`.ranks--page`),
+    the night band and questions. Sections with no visible heading carry a hidden h2 (`.sr-only`) for screen readers.
+  - The closing section of the home page, word for word (not on `/press/`). It is a frosted sheet, or plain sky where the
+    section before it is already a sheet, so two sections never share one background.
+- **Word table** (`.ctable` in a `.ctable-card`, 2026-12-06). A real `<table>` with words in its cells (the modes table is
+  for yes and no): a row-header column in Nunito 700, cells in Small type on phones and Body from 768 px, `--track`
+  hairlines between rows, a fixed layout so nothing scrolls sideways at 320 px. The caption is hidden but read out. At most
+  54rem wide (`.ctable-card--narrow`: 26rem, for a two-column table).
+- **Fact list** (`.factlist`, `/press/`, 2026-12-06). A `<dl>` in a card: the term in Quicksand 700 Small, `--text-muted`,
+  above its value on phones and in an 11rem column beside it from 768 px; rows divided by `--track` hairlines.
+- **Text card** (`.textcard`, 2026-12-06). A card with an h3 and paragraphs and no picture, in a row of two or three.
+- **Quest rows with a heading** (`.quests--page`, 2026-12-06): the home page's quest rows with an h3 above the words and the
+  picture aligned to the top.
 - **Who it is for.** The statement line "For everyone 13 and over." (the `.who__text` display line), then a
   normal paragraph of examples, then the Lead line.
 

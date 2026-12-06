@@ -33,12 +33,55 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "ProvenXP",
-  "alternateName": ["ProvenXP: Habit Tracker Game", "provenxp.com"],
-  "url": "https://provenxp.com/",
-  "description": "Turn habits into quests in a habit tracker game where you prove what you did.",
-  "inLanguage": "en"
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://provenxp.com/#website",
+      "name": "ProvenXP",
+      "alternateName": ["ProvenXP: Habit Tracker Game", "provenxp.com"],
+      "url": "https://provenxp.com/",
+      "description": "Turn habits into quests in a habit tracker game where you prove what you did.",
+      "inLanguage": "en",
+      "publisher": { "@id": "https://provenxp.com/#organization" },
+      "about": { "@id": "https://provenxp.com/#app" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://provenxp.com/#organization",
+      "name": "ProvenXP",
+      "url": "https://provenxp.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://provenxp.com/assets/img/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "email": "provenxp@gmail.com",
+      "sameAs": [
+        "https://www.youtube.com/@provenxp",
+        "https://www.tiktok.com/@provenxp",
+        "https://www.instagram.com/provenxpapp/",
+        "https://www.facebook.com/profile.php?id=61597380293571"
+      ]
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://provenxp.com/#app",
+      "name": "ProvenXP",
+      "alternateName": "ProvenXP: Habit Tracker Game",
+      "operatingSystem": "Android",
+      "applicationCategory": "Productivity",
+      "url": "https://play.google.com/store/apps/details?id=com.provenxp.app",
+      "image": "https://provenxp.com/assets/img/icon-512.png",
+      "description": "Turn habits into quests in a habit tracker game where you prove what you did. Free to play. Pre-register on Google Play.",
+      "inLanguage": "en",
+      "offers": {
+        "@type": "Offer",
+        "price": "0"
+      },
+      "publisher": { "@id": "https://provenxp.com/#organization" }
+    }
+  ]
 }
 </script>
 </head>
@@ -187,6 +230,7 @@
           </div>
         </li>
       </ul>
+      <p class="seemore"><a href="/proof/">How proof works</a></p>
     </div>
   </section>
 
@@ -225,6 +269,7 @@
           <img src="/assets/img/badges/achievement-perfect_day.webp" width="192" height="192" alt="Perfect day achievement badge" loading="lazy" decoding="async">
           <img src="/assets/img/badges/achievement-weekly_goal_4.webp" width="192" height="192" alt="Weekly goal achievement badge" loading="lazy" decoding="async">
         </div>
+        <p class="seemore"><a href="/streaks/">Streaks, schedules and time off</a></p>
       </div>
       <ul class="ticks split__b">
         <li>Daily habits with streaks and weekday schedules</li>
@@ -247,6 +292,7 @@
           <li><img src="/assets/img/scenes/subject-day-crystal.webp" width="650" height="650" alt="" loading="lazy" decoding="async"><p><strong>Skill trees</strong> for the things you practise</p></li>
           <li><img src="/assets/img/scenes/subject-day-cup.webp" width="650" height="650" alt="" loading="lazy" decoding="async"><p><strong>Trophies:</strong> log real-life wins in your own Hall of Fame</p></li>
         </ul>
+        <p class="seemore"><a href="/quests/">All the quest types</a></p>
       </div>
       <div class="split__b stack">
         <div class="card campaign">
@@ -273,6 +319,7 @@
       <div class="split__a">
         <h2 id="modes-title">Play at your pace</h2>
         <p>New features open one at a time over your first days, so the app never feels overwhelming. Modes can be switched any time in Settings.</p>
+        <p class="seemore"><a href="/modes/">Compare the three modes</a></p>
       </div>
       <div class="split__b card modes">
         <table class="modes__table">
@@ -308,6 +355,7 @@
         <li><div class="classes__pair"><span class="classes__frame"><img src="/assets/img/heroes/starter-samurai-woman.webp" width="360" height="360" alt="Samurai, a woman" loading="lazy" decoding="async"></span><span class="classes__frame"><img src="/assets/img/heroes/starter-samurai-man.webp" width="360" height="360" alt="Samurai, a man" loading="lazy" decoding="async"></span></div><span>Samurai</span></li>
         <li><div class="classes__pair"><span class="classes__frame"><img src="/assets/img/heroes/starter-viking-woman.webp" width="360" height="360" alt="Viking, a woman" loading="lazy" decoding="async"></span><span class="classes__frame"><img src="/assets/img/heroes/starter-viking-man.webp" width="360" height="360" alt="Viking, a man" loading="lazy" decoding="async"></span></div><span>Viking</span></li>
       </ul>
+      <p class="seemore"><a href="/world/#heroes">More about the heroes</a></p>
     </div>
   </section>
 
@@ -320,6 +368,7 @@
           <li>Your home isle grows as your rank rises, in 3D on phones that support it.</li>
           <li>The sky turns to night in the evening.</li>
         </ul>
+        <p class="seemore"><a href="/world/#isle">More about your isle</a></p>
       </div>
       <div class="split__b night__art">
         <img src="/assets/img/isle/isle-night-s7.webp" width="756" height="650" alt="The Legend isle at night, with lit windows in the lighthouse, castle and sky palace" loading="lazy" decoding="async">
@@ -357,6 +406,7 @@
           </div>
         </div>
       </div>
+      <p class="seemore"><a href="/rewards/">All the rewards</a></p>
     </div>
   </section>
 
@@ -367,6 +417,7 @@
         <p class="who__text">For everyone 13 and over.</p>
         <p>For example, students building a study routine, people getting back into the gym, and gamers who want real life to level up too.</p>
         <p class="lead">If a plain to-do list or habit tracker never kept you going, a habit tracker game might.</p>
+        <p class="seemore"><a href="/compare/">How it compares with a plain habit tracker</a></p>
       </div>
     </div>
   </section>
@@ -398,6 +449,30 @@
         <details>
           <summary>What happens if I miss a day or take a break?</summary>
           <p>Take time off for holidays and sick days, so a break does not wreck your streak. When you return after a break, you get a welcome-back bonus. In Hardcore mode a missed scheduled habit costs health, but your rank and proven XP are never touched.</p>
+        </details>
+        <details>
+          <summary>Is there a habit tracker that checks you really did it?</summary>
+          <p>Yes: ProvenXP is a habit tracker game where you can prove a habit with a focus timer, or by checking in at a place like the gym and staying for your workout. Your phone checks the proof, and proven effort earns more XP and fills your rank. You can also tick a quest on trust. <a href="/proof/">How proof works</a></p>
+        </details>
+        <details>
+          <summary>What is a life RPG app?</summary>
+          <p>A life RPG app turns real life into a role-playing game, and ProvenXP is one: your habits, goals and to-dos become quests, and finishing them earns XP and coins, levels up your hero and grows your own floating isle. In ProvenXP your level shows all your progress, and your rank counts only what you proved. <a href="/world/">Heroes and your isle</a></p>
+        </details>
+        <details>
+          <summary>Is there a habit tracker game for studying?</summary>
+          <p>Yes: ProvenXP has a Students starter pack, with quests like “Study 45 min” and “Write for 25 min” on a focus timer and “Library session” with a check-in. Main quests break a goal like “Pass the final exam” into milestones, and there are campaign templates for exam season and a thesis. <a href="/quests/">Quest types</a></p>
+        </details>
+        <details>
+          <summary>Is there a habit tracker game for the gym?</summary>
+          <p>Yes: in ProvenXP you can check in at your gym and stay for your workout to prove it, which earns more XP and fills your rank. The Fitness starter pack has quests like “Gym session” with a check-in, “30 min workout” on a focus timer and a main quest, “Run 5 km without stopping”. A habit can repeat every day, on chosen weekdays, or a number of times a week, like “Gym 3 times a week”. <a href="/streaks/">Streaks and schedules</a></p>
+        </details>
+        <details>
+          <summary>Is there a habit tracker that does not break your streak when you are sick or on holiday?</summary>
+          <p>Yes: ProvenXP lets you plan time off for holidays and sick days, so a break does not wreck your streak. You plan days off ahead, and on a day off no daily habit is judged, in any mode. In Chill mode a missed day only pauses a streak, and in RPG and Hardcore a rest day you own covers a day you missed. <a href="/streaks/">Streaks and time off</a></p>
+        </details>
+        <details>
+          <summary>Is there a gamified habit tracker that is not overwhelming?</summary>
+          <p>Yes: ProvenXP opens its features one at a time over your first days, so the app never feels overwhelming. You start with quests, proof, XP and your isle; daily bounties, the shop, the weekly boss, skills, campaigns and trophies follow. Chill mode gives you XP, levels and streaks with no pressure. <a href="/modes/">The three modes</a></p>
         </details>
         <details>
           <summary>When can I get it?</summary>
@@ -466,9 +541,21 @@
       <li><a href="https://www.tiktok.com/@provenxp" rel="noopener">TikTok</a></li>
       <li><a href="https://www.instagram.com/provenxpapp/" rel="noopener">Instagram</a></li>
       <li><a href="https://www.facebook.com/profile.php?id=61597380293571" rel="noopener">Facebook</a></li>
-      <!-- CONTACT-SLOT -->
+      <li><a href="mailto:provenxp@gmail.com">provenxp@gmail.com</a></li>
     </ul>
   </div>
+  <nav class="wrap site-footer__pages" aria-label="More about ProvenXP">
+    <ul>
+      <li><a href="/proof/">How proof works</a></li>
+      <li><a href="/quests/">Quest types</a></li>
+      <li><a href="/streaks/">Streaks and time off</a></li>
+      <li><a href="/modes/">The three modes</a></li>
+      <li><a href="/world/">Heroes and your isle</a></li>
+      <li><a href="/rewards/">Rewards</a></li>
+      <li><a href="/compare/">ProvenXP compared</a></li>
+      <li><a href="/press/">Fact sheet</a></li>
+    </ul>
+  </nav>
 </footer>
 </body>
 </html>

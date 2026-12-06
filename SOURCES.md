@@ -41,6 +41,40 @@ coins; HP) restate the published mode sentences from the full description. Short
 site: "On trust", "Achievements and titles". The answers under "Questions and answers" about ads, the save and
 location point to "Your data, plainly" instead of repeating it in full.
 
+## The pages added on 2026-12-06 (help AI tools find the app)
+
+Read on 2026-12-06 from `origin/main` at `3f388363`. Every sentence about ProvenXP on these pages restates a fact of the
+documents below; nothing is taken from anywhere else. Words written for the website alone (headings, the "basics" of
+`/compare/`, link texts, picture descriptions) describe no fact about the app.
+
+| On the site | Source in the app repo | Commit |
+| --- | --- | --- |
+| The six new questions on the home page (studying, the gym, time off, a life RPG, proof, not overwhelming) | `docs/free-release-paperwork.md`, section 4 (the full description); the starter packs and quest form in `docs/features.md` ("First launch", "Creating and editing quests"); time off, modes and the slow unlock in `docs/game-mechanics.md` | `be4a6536`, `caaa23e7` (both 2026-12-03) |
+| `/proof/`: the three proof methods, the focus timer's session lengths and away allowance, the check-in, what proof pays (×1.5, Hard and Epic need proof, lanterns, the weekly goal, boss damage), the ranks and Legend II to V, the rank titles, the time to Initiate and to Veteran, the daily limit of 600 proven XP, one proven check-in a day, the lower pay for repeats, the phone's date | `docs/game-mechanics.md`: "XP and coins", "Levels and hero tiers", "Rank", "Proof: on trust vs verified", "Focus timer", "Location", "Weekly boss", "Weekly proven days", "Earned titles" | `caaa23e7` (2026-12-03) |
+| `/quests/`: the quest builder, the seven paths and their packs, the five quest types, the skill and campaign templates, base XP by difficulty, the life stats, trophies, when skills, campaigns and trophies open | `docs/features.md` ("First launch", "Creating and editing quests"); `docs/game-mechanics.md` ("Quest types", "XP and coins", "Life stats", "Trophies", "The slow unlock") | `caaa23e7` (2026-12-03) |
+| `/streaks/`: schedules and times a week, the streak bonus and its caps, a missed day by mode, streak repair, time off and its limits, rest days, the weekly goal, the week in review, reminders, welcome back, undo | `docs/game-mechanics.md`: "Streaks and weekday schedules", "Times a week", "Time off", "Weekly proven days and the week in review", "Daily reminder", "A quest's own reminder", "Welcome back and the comeback bonus", "Undo the last completion" | `caaa23e7` (2026-12-03) |
+| `/modes/`: the modes table, Chill, RPG, Hardcore (HP, knockout, level slipping, the quiet isle), leaving Hardcore, switching, the slow unlock | `docs/game-mechanics.md`: "Modes", "Hardcore mode", "Level decay", "The quiet isle", "Loot", "The slow unlock" | `caaa23e7` (2026-12-03) |
+| `/world/`: the seven classes, picked once and the others sold for coins, the isle by rank, 3D or still pictures, lanterns, proof crystals, the eleven decorations, night from 8 pm to 6 am, the stat isles | `docs/features.md` ("First launch", step 2; "Hero tab"); `docs/game-mechanics.md` ("Coin shop", "Isle decorations", "Weekly proven days"); the landmarks per rank from `docs/art-rights.md`, AR-13 | `caaa23e7` (2026-12-03) |
+| `/rewards/`: bounties and the re-roll, the weekly boss (examples of the twelve, weakness, size, reward), achievements and earned titles, the shop and what it never sells, loot, the balloon | `docs/game-mechanics.md`: "Daily bounties", "Weekly boss", "Achievements", "Earned titles", "Coin shop", "Loot", "The balloon ad"; "More than 60 achievements and 20 titles" and the ads lines are the full description's own | `caaa23e7`, `be4a6536` (2026-12-03) |
+| `/compare/`: every fact in the ProvenXP column, "What ProvenXP asks of you", "What stays simple", "Who it is for" | The pages above and the full description. No other app is named (owner, 2026-12-06) | as above |
+| `/press/`: the one-line description (the store's short description of the free release), the few sentences, the main features, the data lines, the age | `docs/free-release-paperwork.md`, section 4 | `be4a6536` (2026-12-03) |
+| `/press/`: category Productivity | `docs/store-listing.md`, "What is on Google Play now" ("Category: App, Productivity") | `5475e7e9` (2026-12-03) |
+| `/press/`: English only | `docs/features.md`, "Language and region" | `caaa23e7` (2026-12-03) |
+| The contact address `provenxp@gmail.com` (fact sheet, every footer, the `Organization` data) | `docs/store-listing.md`, "Contact and links" (owner, 2026-12-03: "for emails from now on we use provenxp@gmail.com"); chosen for the website by the owner on 2026-12-06 | `5475e7e9` (2026-12-03) |
+| The structured data on the home page: `Organization` (name, logo, email, the four social accounts) and `MobileApplication` (Android, category Productivity, the store address, price 0, the page's description) | As the footer, the contact and the category above | as above |
+
+**Numbers to check again at the release.** The app's own rules say its numbers are placeholders to balance after play-testing
+(`docs/game-mechanics.md`, top). These pages quote some of them: ×1.5 for proof, base XP 5 to 100, focus sessions of 5 to 60
+minutes, the away allowance, 600 proven XP a day, the streak bonus (2% a day, +20% and +50%), time off (from tomorrow, 30 days
+ahead, 14 in a row, 28 in 365), streak repair for 2 days, the welcome-back bonus (up to 50 XP, once in 14 days), the knockout
+(a quarter of the coins, 70 HP), three days before level slips, three levels at most, three bounties, the loot chance (1 in 10)
+and 15 collectibles, eleven decorations, twelve small crystals to a large one, night from 8 pm to 6 am, and the unlock days (2nd,
+3rd, 5th, 7th). To check: in the app repo, `git log --oneline 3f388363..origin/main -- src/game/constants.ts docs/game-mechanics.md`.
+
+**Not taken over:** the full description's location line changed on the app's side after the home page was written (commit
+`f64d2d7e`, "check in or check out"); the home page's data line and its location answer still say "save a place or check in".
+The new `/proof/` page uses the newer line.
+
 ## Look
 
 | On the site | Source in the app repo | Commit |

@@ -7,12 +7,22 @@ A dependency-free static site on GitHub Pages: plain HTML and CSS with a little 
 ## What is here
 
 - `index.html`, `404.html`: the home page and the not-found page, with `assets/` (one stylesheet, one script, the
-  app's fonts and art).
+  app's fonts and art). The script runs only on the home page; the other pages have none.
+- One folder per page, each with its own `index.html` (added 2026-12-06, to help search engines and AI tools understand
+  the app):
+  - `proof/`: how proof works (focus timer, check-in, on trust, level and rank)
+  - `quests/`: the quest types
+  - `streaks/`: streaks, schedules, time off and reminders
+  - `modes/`: Chill, RPG and Hardcore
+  - `world/`: the heroes and the floating isle
+  - `rewards/`: bounties, the weekly boss, achievements, the shop and the optional ads
+  - `compare/`: ProvenXP beside the basics of a habit tracker or to-do list (no other app is named)
+  - `press/`: the fact sheet for people who write about apps
 - `CNAME`: the custom domain, `provenxp.com`.
 - `app-ads.txt`: the AdMob seller line. AdMob reads it from the root of the domain given as the website in the app's
   Google Play contact details. Without it ad serving is limited, not switched off.
 - `robots.txt`, `sitemap.xml`: for search engines. `robots.txt` keeps this repository's notes (the `.md` files, which
-  GitHub Pages serves too) out of search results; `sitemap.xml` carries the date the home page last changed.
+  GitHub Pages serves too) out of search results; `sitemap.xml` lists every page with the date it last changed.
 - `.nojekyll`: GitHub Pages serves the files as they are (no Jekyll), so this README never becomes the home page.
 - `preview-server.mjs`: the local preview (`node preview-server.mjs`, then <http://localhost:4321/>).
 - [AGENTS.md](AGENTS.md): the rules for anyone, person or agent, who changes this site. [DESIGN.md](DESIGN.md): the
