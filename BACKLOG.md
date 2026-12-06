@@ -130,7 +130,8 @@ This file is public: it holds no private notes.
        small thumbnails (smaller copies would save weight).
      - Not checked: a real phone, browsers other than Chrome, a screen reader.
    - **Published on 2026-12-02:** merged into `main` and pushed on the owner's word.
-2. Owner chooses the contact email for the footer (it goes into both `index.html` and `404.html`).
+2. The contact email for the footer: the owner chose `provenxp@gmail.com` on 2026-12-06 (see Decisions). It is
+   added to every page's footer on the branch `ai-visibility`, with the other changes of item 14.
 3. (Done on 2026-12-02: Enforce HTTPS is on, see Status.)
 4. **Polish pass with Impeccable** (<https://github.com/pbakaus/impeccable>) after the owner's first review
    (owner, 2026-12-02: "Later, not now"). Read its skill file and scripts before installing, install it for
@@ -163,8 +164,8 @@ This file is public: it holds no private notes.
     website changes: (1) link the site to its social accounts in the page's structured data; (2) more
     questions and answers, worded the way people ask AI tools; (3) structured data for the app, before the
     release; (4) a page for each main feature; (5) a fact sheet page for writers; (6) a comparison page.
-    Still open: the contact email for the fact sheet (item 2 above), and whether the comparison page names
-    other apps.
+    Being built on the branch `ai-visibility` (from 2026-12-06), not published. The owner's answers are under
+    Decisions, 2026-12-06. Still open: whether the fact sheet offers the icon and share picture as downloads.
 
 ## Decisions
 
@@ -186,9 +187,23 @@ prompt". The agent wrote a prompt for a new session; nothing is built yet.
   settings do not apply.
 - Agent: no `llms.txt` and no IndexNow for now (offered as things to skip; the owner did not speak about
   them).
-- Still open: whether the comparison page names other apps (the agent also offered a safer version that
-  compares with plain habit trackers and names none), and the contact email for the fact sheet page (Next,
-  item 2).
+- The owner's answers to the agent's questions before the build (2026-12-06), on the branch `ai-visibility`:
+  - The comparison page: "name none for now". It compares ProvenXP with a plain habit tracker and a to-do list
+    and names no other app. A version that names apps can be considered at the release.
+  - The contact email: "yes use that email", that is `provenxp@gmail.com`, the app's public support address
+    (the app repo's decision of 2026-12-03). It goes on the fact sheet and in the footer of every page
+    (Next, item 2).
+  - The feature pages: "keep" the agent's list: `/proof/`, `/quests/`, `/streaks/`, `/modes/`, `/world/`
+    (heroes and the isle) and `/rewards/`, plus the fact sheet `/press/` and the comparison `/compare/`.
+  - The app's category in the structured data: "sure go with recommended", that is "Productivity", the Play
+    category recorded in the app repo (`docs/store-listing.md`). Google's list of app types has no
+    productivity type, so Search Console may report this value too; at the release it can change to one of
+    Google's types.
+  - The workflow, effort and models the agent proposed were not objected to: one regular agent at high effort;
+    the agent writes the wording and structured data, Sonnet builds the page layouts and screenshots, Haiku
+    updates docs.
+  - Still open: whether the fact sheet offers the icon and the share picture as downloads (the owner asked for
+    an explanation first).
 
 ### 2026-12-04: new icon and social links
 
