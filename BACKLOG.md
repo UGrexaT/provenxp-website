@@ -5,7 +5,8 @@ This file is public: it holds no private notes.
 
 ## Status (2026-12-06)
 
-- **Help AI tools find the app (Next, item 14), built on 2026-12-06 on the branch `ai-visibility`, not published.**
+- **Help AI tools find the app (Next, item 14), built on 2026-12-06 on the branch `ai-visibility`; published on
+  2026-12-06 (merged into `main` and pushed on the owner's word).**
   - The home page's structured data is one graph: the `WebSite`, an `Organization` named ProvenXP (the icon as logo, the
     contact address, the four social accounts as `sameAs`) and a `MobileApplication` (Android, category "Productivity",
     the store address, an offer at price 0, published by the `Organization`, the icon, the page's description; no rating,
@@ -159,7 +160,7 @@ This file is public: it holds no private notes.
      - Not checked: a real phone, browsers other than Chrome, a screen reader.
    - **Published on 2026-12-02:** merged into `main` and pushed on the owner's word.
 2. The contact email for the footer: the owner chose `provenxp@gmail.com` on 2026-12-06 (see Decisions). It is
-   added to every page's footer on the branch `ai-visibility`, with the other changes of item 14.
+   in every page's footer, published on 2026-12-06 with the other changes of item 14.
 3. (Done on 2026-12-02: Enforce HTTPS is on, see Status.)
 4. **Polish pass with Impeccable** (<https://github.com/pbakaus/impeccable>) after the owner's first review
    (owner, 2026-12-02: "Later, not now"). Read its skill file and scripts before installing, install it for
@@ -196,7 +197,7 @@ This file is public: it holds no private notes.
     website changes: (1) link the site to its social accounts in the page's structured data; (2) more
     questions and answers, worded the way people ask AI tools; (3) structured data for the app, before the
     release; (4) a page for each main feature; (5) a fact sheet page for writers; (6) a comparison page.
-    Being built on the branch `ai-visibility` (from 2026-12-06), not published. The owner's answers are under
+    Built on the branch `ai-visibility` and published on 2026-12-06. The owner's answers are under
     Decisions, 2026-12-06. Still open: whether the fact sheet offers the icon and share picture as downloads.
 
 ## Decisions
@@ -236,6 +237,12 @@ prompt". The agent wrote a prompt for a new session; nothing is built yet.
     updates docs.
   - Still open: whether the fact sheet offers the icon and the share picture as downloads (the owner asked for
     an explanation first).
+- Search Console's expected flags on the app item (no rating; "Productivity" is not one of Google's app
+  types). The owner asked "should we do something about this?". The agent advised leaving both: the item still
+  tells search engines and AI tools what the app is, Google names no penalty for a missing rating, and Google's
+  review rules ("Don't aggregate reviews or ratings from other websites") rule out copying the Play rating, so
+  the stars stay out of reach after the release too. The owner: "Yes, push it" (2026-12-06), so both stay as
+  they are, and the branch was merged into `main` and pushed.
 
 ### 2026-12-04: new icon and social links
 
