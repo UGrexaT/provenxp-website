@@ -169,8 +169,10 @@ This file is public: it holds no private notes.
 6. (Pre-registration: done on 2026-12-03, see Status.) When the app is released on Google Play: change
    "Pre-register on Google Play" to the release wording, rewrite the FAQ answer "When can I get it?" and the
    page description, decide on Google's badge picture, and bring the app's structured data up to date (added
-   before the release on 2026-12-06, see item 14): its description, perhaps one of Google's app types in place
-   of "Productivity", and a rating only once a real one exists on Google Play. The fact sheet's "Status" row and
+   before the release on 2026-12-06, see item 14): its description, and perhaps one of Google's app types in
+   place of "Productivity". No rating: Google's review rules say "Don't aggregate reviews or ratings from other
+   websites", so Google Play's rating may not be copied into it, and the app item stays without stars in Google
+   (checked on 2026-12-06). The fact sheet's "Status" row and
    the new pages' closing button change with the rest.
 7. Smaller font files. The fonts are served as the app's own TrueType files (about 340 KB for three, but
    GitHub Pages compresses them: about 159 KB are downloaded). A WOFF2 copy would save roughly 25 KB more, so
