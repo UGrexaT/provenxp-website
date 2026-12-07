@@ -5,8 +5,8 @@ This file is public: it holds no private notes.
 
 ## Status (2026-12-07)
 
-- **Header menu, social icons and contact (2026-12-07): built and committed on `main`, not pushed yet** (see
-  Decisions, 2026-12-07).
+- **Header menu, social icons and contact (2026-12-07): built and published on 2026-12-07 (pushed to `main` on
+  the owner's word, see Decisions, 2026-12-07).**
   - Every page's header links to the pages: a bar of seven from 1024 px, and below that a "Menu" button that opens
     a panel with Home, the eight pages and the store pill. The panel is a native `popover`, so it needs no script.
   - The footer has four parts: the wordmark with a line from the closing section and the four social accounts as
@@ -241,14 +241,17 @@ email to footer".
 - The email was already in the footer (since 2026-12-06), but as one more plain link in a row of six, so it
   did not read as a contact. It now has its own "Contact" column with an envelope icon.
 - The plain text social links were an agent's choice on 2026-12-04, not the owner's; they are now icons.
-- Agent: the pages are in the header on every page: a bar of seven short names from 1024 px (Proof, Quests,
+- The pages are in the header on every page: a bar of seven short names from 1024 px (Proof, Quests,
   Streaks, Modes, World, Rewards, Compare), and a "Menu" button below that, which opens a panel with Home and
   all eight pages by their full names. The home page's anchor links (How it works, Modes, Heroes, FAQ) left
   the header to make room. The fact sheet is in the menu and the footer, not the bar.
-- Agent: the footer still lists the pages, now in two short columns ("The game" and "More"), as most sites do
-  and so a browser without the menu still reaches every page. To be shown to the owner.
-- Agent: the social icons are the brand marks from Simple Icons (CC0), in the site's ink colour, not the
-  brands' own colours.
+- The footer still lists the pages, now in two short columns ("The game" and "More"), as most sites do and so
+  a browser without the menu still reaches every page.
+- The social icons are the brand marks from Simple Icons (CC0), in the site's ink colour, not the brands' own
+  colours.
+- The three points above were the agent's choices. Shown phone and desktop screenshots, with those choices
+  listed as ones the owner could reverse, and asked "Shall I push it live?", the owner: "it's good, push to
+  live". Published on 2026-12-07.
 
 ### 2026-12-06: helping AI tools find and recommend the app
 
