@@ -142,13 +142,20 @@ Left and right content edges are equal at every width.
 - **Sky.** The page background: the three-stop sky gradient over `--bg`, fixed in feel but painted once (no
   `background-attachment: fixed`). Clouds are the app's two cloud pictures, placed as decoration with
   `alt=""`, never over text.
-- **Header.** The app icon (rounded square), the wordmark "ProvenXP" in Quicksand 700, two to four anchor
-  links (How it works and FAQ always; Modes and Heroes from 560 px). A frosted glass bar; sticky is optional
-  and must never cover a focused element. On the home page the store link is the hero's button, not in the
-  header; on the 404 page the header shows the store pill from 1024 px.
-- **Store pill.** "Pre-register on Google Play" in the 404 page's header (since 2026-12-03; before that the
-  status "Coming soon to Google Play"): a frosted pill with a small mint dot, at least 36 px tall. It links to
-  the store page; on hover its text turns `--level-text` and its border `--level`. No store badge.
+- **Header.** The app icon and wordmark; from 1024 px a bar of seven page links (Proof, Quests, Streaks, Modes,
+  World, Rewards, Compare), the current page in `--level-text` with a 2 px underline; below 1024 px a "Menu" button
+  (a white pill with three bars that turn into a cross) that opens the menu panel. On inner pages and the 404 page the
+  store pill follows the bar from 1024 px; on the home page it is not in the header (its hero has the store button).
+  Since 2026-12-07 (owner: the pages should not be only at the bottom). The header is not sticky.
+- **Menu panel.** A native `popover` (no JavaScript: the button toggles it; Escape and a tap outside close it): a
+  white card with `--r-lg` and the card shadow under the header's right edge, at most 22rem wide, over a dimmed page.
+  Rows 48 px tall in Quicksand 700 with a small chevron: Home, the eight pages by their full names, the current page on
+  `--level-soft`; the store pill at the bottom, full width. Browsers without popover support never show it; the footer
+  links every page for them.
+- **Store pill.** "Pre-register on Google Play" in the header of the inner pages and the 404 page from 1024 px (since
+  2026-12-03; before that the status "Coming soon to Google Play"), and at the bottom of the menu panel on every page:
+  a frosted pill with a small mint dot, at least 36 px tall. It links to the store page; on hover its text turns
+  `--level-text` and its border `--level`. No store badge.
 - **Primary button.** `--action-strong` fill, white Nunito 700 text, `--r-pill`, 48 px tall. Hover darkens
   to `--action-text`, press moves 1 px. At most one per screen. On the home page it is the store link,
   "Pre-register on Google Play", in the hero and again in the closing section; on the 404 page it is "Go to
@@ -197,12 +204,18 @@ Left and right content edges are equal at every width.
   position (`--track-on-sky` empty, `--level` filled, the current one larger).
 - **Question.** A `<details>` with a `<summary>` at least 44 px tall, a plus that turns into a minus, the
   answer in Body type. Works without JavaScript.
-- **Footer.** Quiet: the wordmark, the privacy policy link, plain text links to the YouTube, TikTok, Instagram and Facebook accounts (no icons), and the contact address
-  (`provenxp@gmail.com`, a `mailto:` link, since 2026-12-06). No line about the art
-  (2026-12-02). Small type on `--surface` with a 1 px `--border` line on top, because the section above it,
-  "Your data, plainly", is also `--surface`. A second row (`.site-footer__pages`, a `nav` labelled "More about ProvenXP",
-  since 2026-12-06) links to every page of the site, under a `--track` hairline, in Nunito 600 so it stays quieter than the
-  first row. Every page has the same footer.
+- **Footer.** On `--surface` with a 1 px `--border` line on top, Small type. Four parts: the wordmark with the line
+  "The habit tracker game where showing up levels you up." (from the closing section) and the four social accounts as
+  round 44 px icon buttons (`--surface-alt`, `--border` hairline, ink glyph; hover `--level-soft`, `--level` border,
+  `--level-text` glyph; each named "ProvenXP on YouTube" etc. for screen readers); "The game" (the six feature pages);
+  "More" (ProvenXP compared, Fact sheet, Privacy policy); "Contact" (an envelope icon and `provenxp@gmail.com` as a
+  `mailto:` link). Column heads in Quicksand 700 Small, ink; column links in `--text-muted`, turning `--level-text`
+  and underlined on hover, 44 px tall (36 px from 960 px). Layout: phones two columns (the wordmark part on top, "The game" and "More" side by side, Contact under them), three
+  columns from 768 px, one row of four from 960 px. Since 2026-12-07 (before that, plain text links in two rows). No
+  line about the art (2026-12-02). Every page has the same footer.
+- **Icons.** One SVG sprite, `assets/img/icons.svg` (`<use href>`), 20 px, `currentColor`: the YouTube, TikTok, Instagram
+  and Facebook marks from Simple Icons (CC0) and an envelope drawn for the site; the menu button's bars and cross are
+  drawn inline. Icons only where they name something (the social accounts, the email, the menu); never as decoration.
 - **"See more" link** (`.seemore`, 2026-12-06). A Nunito 700 text link with a 44 px touch area at the end of a home page
   section, to the page that goes deeper ("How proof works", "All the quest types"). At most one per section. On the night
   band it is in the night ink.
@@ -210,9 +223,8 @@ Left and right content edges are equal at every width.
   rewards, who it is for, questions and answers, the closing call, "Your data, plainly", footer. "Your data,
   plainly" is the last section (owner, 2026-12-02); the questions that touch it link to `#data`.
 - **Inner pages** (2026-12-06: `/proof/`, `/quests/`, `/streaks/`, `/modes/`, `/world/`, `/rewards/`, `/compare/`,
-  `/press/`). Each answers one question and goes deeper than its home page section. The same header as the 404 page (nav
-  links to `/#how`, `/#modes`, `/#heroes`, `/#faq`, the store pill from 1024 px) and the same footer as the home page. No
-  script. Then, in order:
+  `/press/`). Each answers one question and goes deeper than its home page section. They share the one header
+  (above), with their own page marked as current, and the same footer as the home page. No script. Then, in order:
   - **Page hero** (`.page-hero`): a split with the line above the headline, the h1 and a Lead line on the left, one app
     picture on the right. The picture is at most 240 px tall on phones and 420 px wide from 960 px, never larger than its
     file. Top padding clears the header, bottom padding is `--pad`. It sits on the page sky.

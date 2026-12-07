@@ -58,13 +58,36 @@
     </a>
     <nav class="site-nav" aria-label="Main">
       <ul>
-        <li><a href="/#how">How it works</a></li>
-        <li class="site-nav__opt"><a href="/#modes">Modes</a></li>
-        <li class="site-nav__opt"><a href="/#heroes">Heroes</a></li>
-        <li><a href="/#faq">FAQ</a></li>
+        <li><a href="/proof/">Proof</a></li>
+        <li><a href="/quests/">Quests</a></li>
+        <li><a href="/streaks/">Streaks</a></li>
+        <li><a href="/modes/" aria-current="page">Modes</a></li>
+        <li><a href="/world/">World</a></li>
+        <li><a href="/rewards/">Rewards</a></li>
+        <li><a href="/compare/">Compare</a></li>
       </ul>
     </nav>
     <a class="pill pill--header" href="https://play.google.com/store/apps/details?id=com.provenxp.app" rel="noopener"><span class="pill__dot" aria-hidden="true"></span>Pre-register on Google Play</a>
+    <button class="menu-button" type="button" popovertarget="site-menu">
+      <svg class="menu-button__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="menu-button__bars" d="M4 7h16M4 12h16M4 17h16"/><path class="menu-button__x" d="M6 6l12 12M18 6 6 18"/></svg>
+      <span>Menu</span>
+    </button>
+    <div class="menu" id="site-menu" popover>
+      <nav aria-label="Main">
+        <ul class="menu__list">
+          <li><a href="/">Home</a></li>
+          <li><a href="/proof/">How proof works</a></li>
+          <li><a href="/quests/">Quest types</a></li>
+          <li><a href="/streaks/">Streaks and time off</a></li>
+          <li><a href="/modes/" aria-current="page">The three modes</a></li>
+          <li><a href="/world/">Heroes and your isle</a></li>
+          <li><a href="/rewards/">Rewards</a></li>
+          <li><a href="/compare/">ProvenXP compared</a></li>
+          <li><a href="/press/">Fact sheet</a></li>
+        </ul>
+      </nav>
+      <a class="pill menu__store" href="https://play.google.com/store/apps/details?id=com.provenxp.app" rel="noopener"><span class="pill__dot" aria-hidden="true"></span>Pre-register on Google Play</a>
+    </div>
   </div>
 </header>
 
@@ -163,32 +186,44 @@
 </main>
 
 <footer class="site-footer">
-  <div class="wrap site-footer__row">
-    <a class="brand" href="/" aria-label="ProvenXP home">
-      <img class="brand__icon" src="/assets/img/icon-192.png" width="192" height="192" alt="" loading="lazy" decoding="async">
-      <span class="brand__name">ProvenXP</span>
-    </a>
-    <ul class="site-footer__links">
-      <li><a href="https://ugrexat.github.io/provenxp-privacy/" rel="noopener">Privacy policy</a></li>
-      <li><a href="https://www.youtube.com/@provenxp" rel="noopener">YouTube</a></li>
-      <li><a href="https://www.tiktok.com/@provenxp" rel="noopener">TikTok</a></li>
-      <li><a href="https://www.instagram.com/provenxpapp/" rel="noopener">Instagram</a></li>
-      <li><a href="https://www.facebook.com/profile.php?id=61597380293571" rel="noopener">Facebook</a></li>
-      <li><a href="mailto:provenxp@gmail.com">provenxp@gmail.com</a></li>
-    </ul>
+  <div class="wrap site-footer__grid">
+    <div class="site-footer__about">
+      <a class="brand" href="/" aria-label="ProvenXP home">
+        <img class="brand__icon" src="/assets/img/icon-192.png" width="192" height="192" alt="" loading="lazy" decoding="async">
+        <span class="brand__name">ProvenXP</span>
+      </a>
+      <p class="site-footer__tag">The habit tracker game where showing up levels you up.</p>
+      <ul class="social" aria-label="Follow ProvenXP">
+        <li><a class="social__link" href="https://www.youtube.com/@provenxp" rel="noopener" aria-label="ProvenXP on YouTube"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#youtube"/></svg></a></li>
+        <li><a class="social__link" href="https://www.tiktok.com/@provenxp" rel="noopener" aria-label="ProvenXP on TikTok"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#tiktok"/></svg></a></li>
+        <li><a class="social__link" href="https://www.instagram.com/provenxpapp/" rel="noopener" aria-label="ProvenXP on Instagram"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#instagram"/></svg></a></li>
+        <li><a class="social__link" href="https://www.facebook.com/profile.php?id=61597380293571" rel="noopener" aria-label="ProvenXP on Facebook"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#facebook"/></svg></a></li>
+      </ul>
+    </div>
+    <nav class="site-footer__col site-footer__col--game" aria-labelledby="footer-game">
+      <h2 class="site-footer__head" id="footer-game">The game</h2>
+      <ul>
+        <li><a href="/proof/">How proof works</a></li>
+        <li><a href="/quests/">Quest types</a></li>
+        <li><a href="/streaks/">Streaks and time off</a></li>
+        <li><a href="/modes/">The three modes</a></li>
+        <li><a href="/world/">Heroes and your isle</a></li>
+        <li><a href="/rewards/">Rewards</a></li>
+      </ul>
+    </nav>
+    <nav class="site-footer__col site-footer__col--more" aria-labelledby="footer-more">
+      <h2 class="site-footer__head" id="footer-more">More</h2>
+      <ul>
+        <li><a href="/compare/">ProvenXP compared</a></li>
+        <li><a href="/press/">Fact sheet</a></li>
+        <li><a href="https://ugrexat.github.io/provenxp-privacy/" rel="noopener">Privacy policy</a></li>
+      </ul>
+    </nav>
+    <div class="site-footer__col site-footer__col--contact">
+      <h2 class="site-footer__head">Contact</h2>
+      <a class="site-footer__mail" href="mailto:provenxp@gmail.com"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/img/icons.svg#mail"/></svg>provenxp@gmail.com</a>
+    </div>
   </div>
-  <nav class="wrap site-footer__pages" aria-label="More about ProvenXP">
-    <ul>
-      <li><a href="/proof/">How proof works</a></li>
-      <li><a href="/quests/">Quest types</a></li>
-      <li><a href="/streaks/">Streaks and time off</a></li>
-      <li><a href="/modes/">The three modes</a></li>
-      <li><a href="/world/">Heroes and your isle</a></li>
-      <li><a href="/rewards/">Rewards</a></li>
-      <li><a href="/compare/">ProvenXP compared</a></li>
-      <li><a href="/press/">Fact sheet</a></li>
-    </ul>
-  </nav>
 </footer>
 </body>
 </html>

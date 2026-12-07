@@ -16,6 +16,7 @@ should not read.
 | `proof/`, `quests/`, `streaks/`, `modes/`, `world/`, `rewards/`, `compare/`, `press/` | One page each (`index.html`), added 2026-12-06: the feature pages, the comparison and the fact sheet. The list is in README.md |
 | `assets/css/styles.css`, `assets/js/site.js` | The one stylesheet and the one script |
 | `assets/fonts/`, `assets/img/` | The app's fonts and art, copied from the app (see SOURCES.md) |
+| `assets/img/icons.svg` | The icon sprite: social marks and UI icons, not from the app (see SOURCES.md) |
 | `app-ads.txt`, `CNAME`, `.nojekyll` | AdMob's seller file, the custom domain, and "serve files as they are" |
 | `preview-server.mjs` | The local preview server |
 | [DESIGN.md](DESIGN.md) | The design system: colours, fonts, spacing, components, motion |
@@ -54,7 +55,8 @@ Where to look in the app repo:
 
 **Use only art that ships in the app.** Do not use: the store screenshots and feature graphic under `docs/`
 (old, being replaced), `docs/art-guide.md` (out of date), the QA images under `docs/`, or any drawn art.
-Leave app screenshots out until the new ones exist.
+Leave app screenshots out until the new ones exist. The one exception is the icon sprite
+`assets/img/icons.svg` (owner, 2026-12-07: social links as icons), which is not art.
 
 ## Content rules
 

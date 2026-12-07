@@ -23,6 +23,7 @@ changed since the site was built.
 | The site's name, other name and description for search engines (the `WebSite` data in the head of `index.html`) | `docs/free-release-paperwork.md`, section 4: the name, the store title and the short description | as above |
 | The FAQ answers | Built only from the sentences of the full description above | as above |
 | The footer's account addresses: YouTube `@provenxp`, TikTok `@provenxp` and Instagram `provenxpapp` (read on 2026-12-04 from `origin/main`), and the Facebook Page `profile.php?id=61597380293571` (read on 2026-12-04 from the app repo's local branch `claude/social-check`, commit `80e4f13d`, not on `origin/main` yet) | `docs/social-accounts.md`, "The accounts" | `b5350e00` (2026-12-04) |
+| The footer line "The habit tracker game where showing up levels you up." | Reused from the home page's closing section (see the first row of this table) | as above |
 | Privacy policy address | `docs/store-listing.md`, "Contact and links" | `658d39be` (2026-12-01) |
 | Pre-registration is open and the app is not released yet (read on 2026-12-03 from `origin/main` at `f40fb1fc`) | `docs/backlog.md`, "Where the latest work is": "Pre-registration started by the owner" | `f40fb1fc` (2026-12-03) |
 | "to get a notification when it is" released (the FAQ answer "When can I get it?") | `docs/marketing-plan.md`, the pre-registration note taken from Play Console Help 9084187: people who pre-registered get a notification at launch | `a99252e7` (2026-12-03) |
@@ -120,6 +121,7 @@ Made from the app's files for the website:
 | File in `assets/img/` | Made from |
 | --- | --- |
 | `icon-512.png`, `icon-192.png`, `apple-touch-icon.png` (180 px), `favicon-48.png` | `assets/icon.png` (1024 px, commit `44e77bd0`, 2026-12-03: the gold crest with "XP"; AR-05), resized. Replaced the earlier purple shield with a tick (commit `87e922b8`) on 2026-12-04 |
+| `icons.svg` (the icon sprite: `youtube`, `tiktok`, `instagram`, `facebook`, `mail`) | Not from the app repo. The four brand marks are from Simple Icons, <https://simpleicons.org>, CC0 1.0 (files `icons/youtube.svg`, `tiktok.svg`, `instagram.svg`, `facebook.svg` on its `develop` branch, read 2026-12-07); the marks belong to their owners and are used only to link to ProvenXP's own accounts. The envelope and the menu icon are simple shapes drawn for the site. |
 | `share.jpg` (1200 x 630, the picture shown when the link is shared) | The page sky colours from `src/ui/theme.ts` (`SKY`), `isle-day-s7.webp`, the two cloud pictures, `assets/icon.png`, the name in Quicksand and the store's short description in Nunito. On 2026-12-04 only the icon in it was replaced (the new crest, same place, size and rounded corners); nothing else in the picture changed |
 
 Not used, by the owner's decision: the store screenshots and feature graphic under `docs/` (old, being

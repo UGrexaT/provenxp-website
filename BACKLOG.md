@@ -3,7 +3,24 @@
 Status, the owner's decisions and what is next for the ProvenXP website. Newest first inside each section.
 This file is public: it holds no private notes.
 
-## Status (2026-12-06)
+## Status (2026-12-07)
+
+- **Header menu, social icons and contact (2026-12-07): built and committed on `main`, not pushed yet** (see
+  Decisions, 2026-12-07).
+  - Every page's header links to the pages: a bar of seven from 1024 px, and below that a "Menu" button that opens
+    a panel with Home, the eight pages and the store pill. The panel is a native `popover`, so it needs no script.
+  - The footer has four parts: the wordmark with a line from the closing section and the four social accounts as
+    round icon buttons; "The game" (six pages); "More" (compared, fact sheet, privacy policy); "Contact" (envelope
+    icon and `provenxp@gmail.com`). The icons are one sprite, `assets/img/icons.svg` (Simple Icons, CC0).
+  - The home page's header lost its four anchor links (How it works, Modes, Heroes, FAQ).
+  - Built by a Sonnet helper from the main session's spec; the main session reviewed the diff and changed two
+    footer details (heads in ink and links in the muted colour; 36 px link rows from 960 px).
+  - Checked on the local preview in headless Chrome: the home page, `/proof/`, `/press/` and the 404 page at 320,
+    390, 768, 1024 and 1440 px, the menu open at 320, 390 and 768 px, the footer at every width, the home page with
+    reduced motion; no sideways scroll; the bar and the store pill fit on one line at 1024 px. In the browser pane
+    at 375 px: Tab reaches the Menu button, Enter opens the panel, Tab goes into it, Escape closes it and returns
+    focus to the button; no console errors; every request goes to the site itself.
+  - Not checked: a real phone, browsers other than Chrome, a screen reader.
 
 - **Help AI tools find the app (Next, item 14), built on 2026-12-06 on the branch `ai-visibility`; published on
   2026-12-06 (merged into `main` and pushed on the owner's word).**
@@ -214,6 +231,24 @@ This file is public: it holds no private notes.
 
 Owner's decisions, in the owner's words where quoted. "Agent" marks a choice an agent made that the owner
 has not confirmed yet.
+
+### 2026-12-07: a header menu, social icons and a clear contact
+
+Owner: "the new additions like new pages and social media link look really bad right now, we need to fix
+that. pages shouldn't be at the bottom. social media links shouldn't just be text. we need to add contact
+email to footer".
+
+- The email was already in the footer (since 2026-12-06), but as one more plain link in a row of six, so it
+  did not read as a contact. It now has its own "Contact" column with an envelope icon.
+- The plain text social links were an agent's choice on 2026-12-04, not the owner's; they are now icons.
+- Agent: the pages are in the header on every page: a bar of seven short names from 1024 px (Proof, Quests,
+  Streaks, Modes, World, Rewards, Compare), and a "Menu" button below that, which opens a panel with Home and
+  all eight pages by their full names. The home page's anchor links (How it works, Modes, Heroes, FAQ) left
+  the header to make room. The fact sheet is in the menu and the footer, not the bar.
+- Agent: the footer still lists the pages, now in two short columns ("The game" and "More"), as most sites do
+  and so a browser without the menu still reaches every page. To be shown to the owner.
+- Agent: the social icons are the brand marks from Simple Icons (CC0), in the site's ink colour, not the
+  brands' own colours.
 
 ### 2026-12-06: helping AI tools find and recommend the app
 
