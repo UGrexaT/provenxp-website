@@ -10,8 +10,10 @@ This file is public: it holds no private notes.
   - The home page's structured data is one graph: the `WebSite`, an `Organization` named ProvenXP (the icon as logo, the
     contact address, the four social accounts as `sameAs`) and a `MobileApplication` (Android, category "Productivity",
     the store address, an offer at price 0, published by the `Organization`, the icon, the page's description; no rating,
-    reviews, download count or release date). schema.org's validator: 0 errors, 0 warnings. Google is expected to call the
-    app item not eligible (no rating) and may also flag the category, which is not on its list (see Decisions).
+    reviews, download count or release date). schema.org's validator: 0 errors, 0 warnings. Google's Rich Results Test
+    on the live home page (2026-12-07): 2 valid items, `Organization` and "Software Apps"; the app item has two
+    non-critical issues, both marked optional: no `aggregateRating` and no `priceCurrency`. The category
+    "Productivity" was not flagged. (Before the test the agent expected "not eligible"; see Decisions.)
   - Six new questions on the home page, worded as people ask AI tools (proof, a life RPG, studying, the gym, time off, not
     overwhelming), each linking to a new page. No FAQ structured data.
   - Eight new pages, each a folder with its own title, description, canonical link, share tags, a `WebPage` item linked to
@@ -27,7 +29,14 @@ This file is public: it holds no private notes.
     never-write phrases; schema.org's validator on the home page's graph and on the `WebPage` and `AboutPage` items: 0
     errors, 0 warnings. Fixed after the first look: the page picture on phones was a screen tall (now at most 240 px), two
     sections shared one background on four pages, and "to-dos" broke at its hyphen in a heading.
-  - Not checked: a real phone, other browsers, a screen reader, Google's Rich Results Test (it needs the live page).
+  - Not checked: a real phone, other browsers, a screen reader. (Google's Rich Results Test was run on the live page on
+    2026-12-07, see above.)
+  - Search engines told on 2026-12-07 (owner: "Yes, do both"; the owner signed in to the ProvenXP Google account in
+    Chrome). Google Search Console: indexing requested and confirmed for the eight new pages (each was "URL is unknown
+    to Google") and for the home page (indexed already; asked again because it changed), and `sitemap.xml` submitted
+    again (it now shows 9 pages found; Google had last read it on 2026-12-05 with 1). Bing Webmaster Tools: the same nine
+    addresses sent through URL Submission ("9 URLs submitted Successfully"; its daily limit is 100), and the sitemap
+    submitted again (status "Processing"). To check in a few days: whether the new pages are indexed by each.
   - Left out on purpose: `site.js` on the new pages (they have no growing isle; the 404 page has none either). The script
     itself returns early when a page has no isle (`if (!hero) return;`).
   - Found, not changed: the app's description now says location is read "when you tap to save a place, check in or check
@@ -189,7 +198,8 @@ This file is public: it holds no private notes.
     woman (owner, 2026-12-02), and the sky pirate man's right boot is wrong (owner, 2026-12-02; hidden on
     the site by showing every hero from the boots up).
 
-12. (Done on 2026-12-03: Google Search Console and Bing Webmaster Tools, see Status.) Still to check: whether
+12. (Done on 2026-12-03: Google Search Console and Bing Webmaster Tools, see Status. Google had indexed the home page
+    by 2026-12-07.) Still to check: whether
     the home page has been indexed by each.
 13. Links to the site from places the owner already has: the website field of this GitHub repository, the
     privacy policy page (it does not link here today), and the Play listing's website field.
